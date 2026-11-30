@@ -4139,8 +4139,8 @@ WK.QuestsDB = {
 {84171,"Just Compensation","[Just Compensation]",60,58,nil,nil,nil,nil,34.4,37.4,230317,nil,nil,nil,nil,nil,1},
 {84172,"Just Compensation","[Just Compensation]",60,58,2,nil,nil,nil,34.4,37.4,230317,nil,nil,nil,nil,nil,1},
 {84173,"Just Compensation","Une juste compensation",60,58,2,nil,nil,nil,34.4,37.4,230317,nil,nil,nil,nil,nil,1},
-{84174,"Just Compensation","[Just Compensation]",60,58,2,nil,nil,nil,34.4,37.4,230317,nil,nil,nil,nil,nil,1},
-{84175,"Just Compensation","[Just Compensation]",60,58,2,nil,nil,nil,34.4,37.4,230317,nil,nil,nil,nil,nil,1},
+{84174,"Just Compensation","[Just Compensation]",60,58,2,nil,nil,nil,34.4,37.4,230317,9950,nil,nil,nil,nil,1},
+{84175,"Just Compensation","[Just Compensation]",60,58,2,nil,nil,nil,34.4,37.4,230317,9950,nil,nil,nil,nil,1},
 {84176,"Just Compensation","[Just Compensation]",60,58,2,nil,nil,nil,34.4,37.4,230317,nil,nil,nil,nil,nil,1},
 {84177,"Just Compensation","[Just Compensation]",60,58,2,nil,nil,nil,34.4,37.4,230317,nil,nil,nil,nil,nil,1},
 {84178,"Just Compensation","[Just Compensation]",60,58,2,nil,nil,nil,34.4,37.4,230317,nil,nil,nil,nil,nil,1},
@@ -4367,7 +4367,7 @@ WK.QuestsDB = {
 {84202,"Saving the Best for Last","[Saving the Best for Last]",60,58,1,nil,nil,nil,42.4,52.2,230319,nil,nil,nil,nil,nil,1},
 {95817,"Rotgath Stonebeard","Rotgath Barbe-de-Pierre",60,1,1},
 {97447,"An Earnest Proposition","Une proposition sérieuse",60,58,1,nil,nil,nil,nil,nil,nil,6600},
-{97448,"Just Compensation","Une juste compensation",60,58,1,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,1},
+{97448,"Just Compensation","Une juste compensation",60,58,1,nil,nil,nil,nil,nil,nil,9950,nil,nil,nil,nil,1},
 },
 [1456] = {
 {768,"Gathering Leather","La chasse aux peaux",8,4,2,nil,"p","Dépeçage",44.4,44.7,3050,880},
@@ -5113,6 +5113,7 @@ WK.QuestsDB = {
 },
 }
 WK.QuestsOther = {
+{84197,"Saving the Best for Last",nil,0,0},
 {96605,"The Great Outdoors","Les grands espaces sauvages",6,4,2,nil,nil,nil,nil,nil,nil,405,nil,nil,nil,nil,nil,{95998,96101,96604,96606,96607,96608},nil,nil,nil,32},
 {96630,"The Adventurer","L’aventurière",6,4,1,nil,nil,nil,nil,nil,nil,405,{921},nil,96606,nil,nil,{96606,96627,96628,96638,96652,96656,96659}},
 {96661,"Camping 101: Cooking","Introduction au camping : la cuisine",6,4,2,nil,nil,nil,nil,nil,nil,270,{95998,96101,96604,96605,96606,96607,96608},nil,nil,nil,nil,{96626,96629,96634,96646,96655,96658}},
