@@ -788,5 +788,5 @@ WK.RepeatQuests = {
 [98900]={"Darkspear Islands Clash",nil,59,50,1,2524,15351,nil,nil,nil,nil,"2799:100"},
 [98902]={"Darkspear Islands Clash",nil,60,60,1,2524,15351,nil,nil,nil,nil,"2799:100"},
 [99195]={"Additional Runecloth",nil,60,50,1,1416,276170,11.6,57.4,nil,nil,"2779:50"},
-[99200]={"Additional Runecloth",nil,60,50,1,1412,nil,nil,nil,nil,nil,"2778:50"},
+[99200]={"Additional Runecloth",nil,60,50,1,1412,276171,34.2,22.4,nil,nil,"2778:50"},
 }
