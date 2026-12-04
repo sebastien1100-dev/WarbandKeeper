@@ -12,18 +12,18 @@
   {
    "skill": [
     50,
-    103
+    110
    ],
    "recipe": 6499,
-   "crafts": 57
+   "crafts": 70
   },
   {
    "skill": [
-    103,
+    110,
     125
    ],
-   "recipe": 25704,
-   "crafts": 23
+   "recipe": 2546,
+   "crafts": 16
   },
   {
    "skill": [
@@ -36,26 +36,18 @@
   {
    "skill": [
     175,
-    210
+    200
    ],
    "recipe": 7828,
-   "crafts": 45
+   "crafts": 28
   },
   {
    "skill": [
-    210,
-    215
-   ],
-   "recipe": 1247741,
-   "crafts": 8
-  },
-  {
-   "skill": [
-    215,
+    200,
     260
    ],
    "recipe": 21175,
-   "crafts": 55
+   "crafts": 70
   },
   {
    "skill": [
@@ -122,7 +114,7 @@
    "rank": "Expert",
    "skill": [
     125,
-    210
+    200
    ],
    "trainers": {
     "alliance": [
@@ -145,7 +137,7 @@
   {
    "rank": "Artisan",
    "skill": [
-    210,
+    200,
     300
    ],
    "trainers": {
@@ -1582,7 +1574,7 @@
      "id": 5503,
      "name": "Clam Meat",
      "count": 1,
-     "price": 22
+     "price": 20
     },
     {
      "id": 159,
@@ -1606,7 +1598,7 @@
      "id": 5504,
      "name": "Tangy Clam Meat",
      "count": 1,
-     "price": 57
+     "price": 60
     },
     {
      "id": 2692,
@@ -1630,7 +1622,7 @@
      "id": 13759,
      "name": "Raw Nightfin Snapper",
      "count": 1,
-     "price": 280
+     "price": 133
     },
     {
      "id": 159,
@@ -1652,62 +1644,6 @@
     }
    ]
   },
-  "25704": {
-   "name": "Smoked Sagefish",
-   "item": {
-    "id": 21072,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 21071,
-     "name": "Raw Sagefish",
-     "count": 1,
-     "price": 55
-    },
-    {
-     "id": 2678,
-     "name": "Mild Spices",
-     "count": 1,
-     "price": 2
-    }
-   ],
-   "source": "recipe",
-   "tools": [],
-   "taught_by": [
-    {
-     "id": 21099,
-     "name": "Recipe: Smoked Sagefish",
-     "vendors": [
-      "Micha Yance",
-      "Derak Nightfall",
-      "Kelsey Yance",
-      "Naal Mistrunner",
-      "Gloria Femmel",
-      "Xen'to",
-      "Fyldan",
-      "Nyoma",
-      "Ronald Burch",
-      "Emrul Riknussun",
-      "Erika Tate",
-      "Tarban Hearthgrain",
-      "Wulan",
-      "Otho Moji'ko",
-      "Reagent Bot",
-      "Aza'bek",
-      "Zerril Softbreeze",
-      "Derek Odds",
-      "Repair Bot",
-      "Kalsey Sanden",
-      "Fimbo Greasemitz",
-      "Paige",
-      "Qujo",
-      "Miranda Turner"
-     ],
-     "price": 500
-    }
-   ]
-  },
   "2540": {
    "name": "Roasted Boar Meat",
    "item": {
@@ -1719,7 +1655,31 @@
      "id": 769,
      "name": "Chunk of Boar Meat",
      "count": 1,
-     "price": 19
+     "price": 33
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "2546": {
+   "name": "Dry Pork Ribs",
+   "item": {
+    "id": 2687,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 2677,
+     "name": "Boar Ribs",
+     "count": 1,
+     "price": 65
+    },
+    {
+     "id": 2678,
+     "name": "Mild Spices",
+     "count": 1,
+     "price": 2
     }
    ],
    "source": "trainer",
@@ -1737,7 +1697,7 @@
      "id": 6362,
      "name": "Raw Rockscale Cod",
      "count": 1,
-     "price": 4
+     "price": 5
     }
    ],
    "source": "recipe",
@@ -1772,25 +1732,7 @@
      "id": 12205,
      "name": "White Spider Meat",
      "count": 2,
-     "price": 188
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "1247741": {
-   "name": "Spinefin Halibut",
-   "item": {
-    "id": 8957,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 8959,
-     "name": "Raw Spinefin Halibut",
-     "count": 1,
-     "price": 168
+     "price": 145
     }
    ],
    "source": "trainer",

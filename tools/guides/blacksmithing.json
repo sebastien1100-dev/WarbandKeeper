@@ -4530,7 +4530,7 @@
      "id": 3575,
      "name": "Iron Bar",
      "count": 1,
-     "price": 310
+     "price": 307
     }
    ],
    "source": "trainer",
@@ -4550,7 +4550,7 @@
      "id": 7912,
      "name": "Solid Stone",
      "count": 4,
-     "price": 169
+     "price": 164
     }
    ],
    "source": "trainer",
@@ -4568,7 +4568,7 @@
      "id": 12365,
      "name": "Dense Stone",
      "count": 1,
-     "price": 288
+     "price": 336
     }
    ],
    "source": "trainer",
@@ -4586,7 +4586,7 @@
      "id": 2835,
      "name": "Rough Stone",
      "count": 1,
-     "price": 5
+     "price": 8
     }
    ],
    "source": "trainer",
@@ -4604,13 +4604,13 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 12,
-     "price": 1084
+     "price": 1018
     },
     {
      "id": 3864,
      "name": "Citrine",
      "count": 2,
-     "price": 945
+     "price": 799
     },
     {
      "id": 7966,
@@ -4622,7 +4622,7 @@
      "id": 4234,
      "name": "Heavy Leather",
      "count": 4,
-     "price": 214
+     "price": 240
     }
    ],
    "source": "trainer",
@@ -4642,7 +4642,7 @@
      "id": 2842,
      "name": "Silver Bar",
      "count": 1,
-     "price": 592
+     "price": 688
     },
     {
      "id": 3470,
@@ -4668,13 +4668,13 @@
      "id": 12359,
      "name": "Thorium Bar",
      "count": 20,
-     "price": 2182
+     "price": 1780
     },
     {
      "id": 7910,
      "name": "Star Ruby",
      "count": 1,
-     "price": 5500
+     "price": 5298
     }
    ],
    "source": "recipe",
@@ -4701,7 +4701,7 @@
      "id": 2841,
      "name": "Bronze Bar",
      "count": 6,
-     "price": 179
+     "price": 175
     }
    ],
    "source": "trainer",
@@ -4721,7 +4721,7 @@
      "id": 3575,
      "name": "Iron Bar",
      "count": 6,
-     "price": 310
+     "price": 307
     },
     {
      "id": 2605,
@@ -4747,19 +4747,19 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 16,
-     "price": 1084
+     "price": 1018
     },
     {
      "id": 7971,
      "name": "Black Pearl",
      "count": 1,
-     "price": 1288
+     "price": 1220
     },
     {
      "id": 1210,
      "name": "Shadowgem",
      "count": 4,
-     "price": 254
+     "price": 299
     },
     {
      "id": 7966,
@@ -4771,7 +4771,7 @@
      "id": 4304,
      "name": "Thick Leather",
      "count": 2,
-     "price": 613
+     "price": 585
     }
    ],
    "source": "trainer",
@@ -4791,19 +4791,19 @@
      "id": 12359,
      "name": "Thorium Bar",
      "count": 34,
-     "price": 2182
+     "price": 1780
     },
     {
      "id": 7910,
      "name": "Star Ruby",
      "count": 1,
-     "price": 5500
+     "price": 5298
     },
     {
      "id": 7909,
      "name": "Aquamarine",
      "count": 1,
-     "price": 1718
+     "price": 1700
     }
    ],
    "source": "recipe",
@@ -4830,7 +4830,7 @@
      "id": 2841,
      "name": "Bronze Bar",
      "count": 5,
-     "price": 179
+     "price": 175
     },
     {
      "id": 2880,
@@ -4842,7 +4842,7 @@
      "id": 2319,
      "name": "Medium Leather",
      "count": 2,
-     "price": 72
+     "price": 88
     }
    ],
    "source": "trainer",
@@ -4862,7 +4862,7 @@
      "id": 2835,
      "name": "Rough Stone",
      "count": 2,
-     "price": 5
+     "price": 8
     }
    ],
    "source": "trainer",
@@ -4880,13 +4880,13 @@
      "id": 12359,
      "name": "Thorium Bar",
      "count": 44,
-     "price": 2182
+     "price": 1780
     },
     {
      "id": 7910,
      "name": "Star Ruby",
      "count": 2,
-     "price": 5500
+     "price": 5298
     }
    ],
    "source": "recipe",
@@ -4913,7 +4913,7 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 28,
-     "price": 1084
+     "price": 1018
     },
     {
      "id": 7972,
@@ -4925,7 +4925,7 @@
      "id": 6037,
      "name": "Truesilver Bar",
      "count": 10,
-     "price": 1695
+     "price": 1632
     },
     {
      "id": 7966,
@@ -4937,7 +4937,7 @@
      "id": 4304,
      "name": "Thick Leather",
      "count": 6,
-     "price": 613
+     "price": 585
     }
    ],
    "source": "trainer",
@@ -4957,7 +4957,7 @@
      "id": 2840,
      "name": "Copper Bar",
      "count": 8,
-     "price": 106
+     "price": 100
     },
     {
      "id": 2320,

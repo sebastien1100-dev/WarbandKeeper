@@ -44,10 +44,18 @@
   {
    "skill": [
     125,
-    150
+    126
    ],
    "recipe": 1244433,
-   "crafts": 31
+   "crafts": 1
+  },
+  {
+   "skill": [
+    126,
+    150
+   ],
+   "recipe": 3278,
+   "crafts": 40
   },
   {
    "skill": [
@@ -522,7 +530,7 @@
      "id": 14047,
      "name": "Runecloth",
      "count": 1,
-     "price": 505
+     "price": 424
     }
    ],
    "source": "trainer",
@@ -540,7 +548,7 @@
      "id": 14047,
      "name": "Runecloth",
      "count": 2,
-     "price": 505
+     "price": 424
     }
    ],
    "source": "trainer",
@@ -594,7 +602,7 @@
      "id": 4338,
      "name": "Mageweave Cloth",
      "count": 1,
-     "price": 485
+     "price": 500
     }
    ],
    "source": "recipe",
@@ -622,7 +630,7 @@
      "id": 3174,
      "name": "Spider Ichor",
      "count": 1,
-     "price": 22
+     "price": 20
     },
     {
      "id": 2678,
@@ -635,6 +643,24 @@
      "name": "Bottle of Dalaran Noir",
      "count": 1,
      "price": 50
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "3278": {
+   "name": "Heavy Wool Bandage",
+   "item": {
+    "id": 3531,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 2592,
+     "name": "Wool Cloth",
+     "count": 2,
+     "price": 118
     }
    ],
    "source": "trainer",
@@ -664,7 +690,7 @@
      "id": 2450,
      "name": "Briarthorn",
      "count": 1,
-     "price": 121
+     "price": 110
     }
    ],
    "source": "trainer",
@@ -694,7 +720,7 @@
      "id": 2453,
      "name": "Bruiseweed",
      "count": 1,
-     "price": 106
+     "price": 300
     }
    ],
    "source": "trainer",
@@ -712,7 +738,7 @@
      "id": 4338,
      "name": "Mageweave Cloth",
      "count": 2,
-     "price": 485
+     "price": 500
     }
    ],
    "source": "trainer",
@@ -730,7 +756,7 @@
      "id": 4306,
      "name": "Silk Cloth",
      "count": 1,
-     "price": 194
+     "price": 198
     }
    ],
    "source": "trainer",
@@ -748,7 +774,7 @@
      "id": 4306,
      "name": "Silk Cloth",
      "count": 2,
-     "price": 194
+     "price": 198
     }
    ],
    "source": "recipe",

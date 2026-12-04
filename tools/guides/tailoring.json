@@ -49,7 +49,7 @@
     119
    ],
    "recipe": 3839,
-   "crafts": 149,
+   "crafts": 156,
    "craftAll": true
   },
   {
@@ -98,8 +98,8 @@
     150,
     160
    ],
-   "recipe": 8764,
-   "crafts": 11
+   "recipe": 3861,
+   "crafts": 10
   },
   {
    "skill": [
@@ -4543,7 +4543,7 @@
      "id": 2318,
      "name": "Light Leather",
      "count": 2,
-     "price": 35
+     "price": 39
     },
     {
      "id": 2321,
@@ -4627,13 +4627,13 @@
      "id": 11176,
      "name": "Dream Dust",
      "count": 4,
-     "price": 2076
+     "price": 2047
     },
     {
      "id": 7910,
      "name": "Star Ruby",
      "count": 1,
-     "price": 5500
+     "price": 5298
     },
     {
      "id": 14341,
@@ -4682,7 +4682,37 @@
      "id": 2592,
      "name": "Wool Cloth",
      "count": 3,
-     "price": 120
+     "price": 118
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "3861": {
+   "name": "Long Silken Cloak",
+   "item": {
+    "id": 4326,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 4305,
+     "name": "Bolt of Silk Cloth",
+     "count": 4,
+     "price": null
+    },
+    {
+     "id": 3827,
+     "name": "Mana Potion",
+     "count": 1,
+     "price": 200
+    },
+    {
+     "id": 4291,
+     "name": "Silken Thread",
+     "count": 1,
+     "price": 500
     }
    ],
    "source": "trainer",
@@ -4724,7 +4754,7 @@
      "id": 4338,
      "name": "Mageweave Cloth",
      "count": 5,
-     "price": 485
+     "price": 500
     }
    ],
    "source": "trainer",
@@ -4815,36 +4845,6 @@
    "tools": [],
    "taught_by": []
   },
-  "8764": {
-   "name": "Earthen Vest",
-   "item": {
-    "id": 7051,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 4305,
-     "name": "Bolt of Silk Cloth",
-     "count": 3,
-     "price": null
-    },
-    {
-     "id": 7067,
-     "name": "Elemental Earth",
-     "count": 1,
-     "price": 2300
-    },
-    {
-     "id": 2321,
-     "name": "Fine Thread",
-     "count": 2,
-     "price": 100
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
   "8776": {
    "name": "Linen Belt",
    "item": {
@@ -4910,7 +4910,7 @@
      "id": 14047,
      "name": "Runecloth",
      "count": 5,
-     "price": 505
+     "price": 424
     }
    ],
    "source": "trainer",
@@ -4958,7 +4958,7 @@
      "id": 4234,
      "name": "Heavy Leather",
      "count": 2,
-     "price": 214
+     "price": 240
     },
     {
      "id": 2321,
@@ -4988,7 +4988,7 @@
      "id": 8170,
      "name": "Rugged Leather",
      "count": 4,
-     "price": 1243
+     "price": 1301
     },
     {
      "id": 14341,
@@ -5021,7 +5021,7 @@
      "id": 4306,
      "name": "Silk Cloth",
      "count": 4,
-     "price": 194
+     "price": 198
     }
    ],
    "source": "trainer",
