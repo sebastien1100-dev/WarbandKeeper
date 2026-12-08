@@ -780,6 +780,7 @@ WK.RepeatQuests = {
 [97066]={"Tip the Scales - Brownell's Blue Striped Racer",nil,60,1,0},
 [97067]={"Tip the Scales - Dezian Queenfish",nil,60,1,0},
 [97583]={"WRIGGLE.",nil,1,1,2,1458,269452,48.2,46},
+[98462]={"Shroud of the Winter Wilds","Le voile des étendues sauvages hivernales",60,55,0,1452,11188,60.8,37.8},
 [98476]={"More Unstable Magic","Plus de magie instable",58,48,2,1412,272633,33.5,22.6,nil,nil,"2787:150"},
 [98888]={"Conflict at Darkspear Islands",nil,39,30,2,2524,15350,nil,nil,nil,nil,"2798:100"},
 [98890]={"Conflict at Darkspear Islands",nil,49,40,2,2524,15350,nil,nil,nil,nil,"2798:100"},
