@@ -4,27 +4,35 @@
   {
    "skill": [
     1,
-    29
+    37
    ],
    "recipe": 2881,
-   "crafts": 33,
+   "crafts": 90,
    "craftAll": true
   },
   {
    "skill": [
-    29,
-    44
+    37,
+    43
    ],
    "recipe": 2152,
-   "crafts": 22
+   "crafts": 10
   },
   {
    "skill": [
-    44,
+    43,
+    47
+   ],
+   "recipe": 3816,
+   "crafts": 4
+  },
+  {
+   "skill": [
+    47,
     57
    ],
    "recipe": 3756,
-   "crafts": 13
+   "crafts": 10
   },
   {
    "skill": [
@@ -72,26 +80,18 @@
   {
    "skill": [
     140,
-    149
-   ],
-   "recipe": 3760,
-   "crafts": 10
-  },
-  {
-   "skill": [
-    149,
-    155
+    158
    ],
    "recipe": 3764,
-   "crafts": 9
+   "crafts": 25
   },
   {
    "skill": [
-    155,
+    158,
     165
    ],
    "recipe": 9196,
-   "crafts": 10
+   "crafts": 7
   },
   {
    "skill": [
@@ -120,34 +120,50 @@
   {
    "skill": [
     186,
-    210
+    209
    ],
    "recipe": 10507,
-   "crafts": 29
+   "crafts": 27
   },
   {
    "skill": [
-    210,
+    209,
+    214
+   ],
+   "recipe": 10511,
+   "crafts": 8
+  },
+  {
+   "skill": [
+    214,
     225
    ],
    "recipe": 10548,
-   "crafts": 15
+   "crafts": 11
   },
   {
    "skill": [
     225,
-    235
+    226
    ],
    "recipe": 19058,
-   "crafts": 15
+   "crafts": 1
   },
   {
    "skill": [
-    235,
+    226,
+    236
+   ],
+   "recipe": 10558,
+   "crafts": 12
+  },
+  {
+   "skill": [
+    236,
     265
    ],
    "recipe": 19049,
-   "crafts": 35
+   "crafts": 34
   },
   {
    "skill": [
@@ -222,7 +238,7 @@
    "rank": "Expert",
    "skill": [
     125,
-    210
+    209
    ],
    "trainers": {
     "alliance": [
@@ -244,7 +260,7 @@
   {
    "rank": "Artisan",
    "skill": [
-    210,
+    209,
     300
    ],
    "trainers": {
@@ -5421,250 +5437,6 @@
  ],
  "craftedTools": {},
  "recipes": {
-  "2881": {
-   "name": "Light Leather",
-   "item": {
-    "id": 2318,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 2934,
-     "name": "Ruined Leather Scraps",
-     "count": 3,
-     "price": 14
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "2152": {
-   "name": "Light Armor Kit",
-   "item": {
-    "id": 2304,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 2318,
-     "name": "Light Leather",
-     "count": 1,
-     "price": 39
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "3817": {
-   "name": "Cured Medium Hide",
-   "item": {
-    "id": 4233,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 4232,
-     "name": "Medium Hide",
-     "count": 1,
-     "price": 300
-    },
-    {
-     "id": 4289,
-     "name": "Salt",
-     "count": 1,
-     "price": 50
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "3818": {
-   "name": "Cured Heavy Hide",
-   "item": {
-    "id": 4236,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 4235,
-     "name": "Heavy Hide",
-     "count": 1,
-     "price": 1149
-    },
-    {
-     "id": 4289,
-     "name": "Salt",
-     "count": 3,
-     "price": 50
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "20650": {
-   "name": "Thick Leather",
-   "item": {
-    "id": 4304,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 4234,
-     "name": "Heavy Leather",
-     "count": 6,
-     "price": 240
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "3756": {
-   "name": "Embossed Leather Gloves",
-   "item": {
-    "id": 4239,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 2318,
-     "name": "Light Leather",
-     "count": 3,
-     "price": 39
-    },
-    {
-     "id": 2320,
-     "name": "Coarse Thread",
-     "count": 2,
-     "price": 10
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "9196": {
-   "name": "Dusky Leather Armor",
-   "item": {
-    "id": 7374,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 4234,
-     "name": "Heavy Leather",
-     "count": 10,
-     "price": 240
-    },
-    {
-     "id": 3824,
-     "name": "Shadow Oil",
-     "count": 1,
-     "price": 2488
-    },
-    {
-     "id": 2321,
-     "name": "Fine Thread",
-     "count": 2,
-     "price": 100
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "10507": {
-   "name": "Nightscape Headband",
-   "item": {
-    "id": 8176,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 4304,
-     "name": "Thick Leather",
-     "count": 5,
-     "price": 585
-    },
-    {
-     "id": 4291,
-     "name": "Silken Thread",
-     "count": 2,
-     "price": 500
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "19049": {
-   "name": "Wicked Leather Gauntlets",
-   "item": {
-    "id": 15083,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 8170,
-     "name": "Rugged Leather",
-     "count": 8,
-     "price": 1301
-    },
-    {
-     "id": 2325,
-     "name": "Black Dye",
-     "count": 1,
-     "price": 1000
-    },
-    {
-     "id": 14341,
-     "name": "Rune Thread",
-     "count": 1,
-     "price": 5000
-    }
-   ],
-   "source": "recipe",
-   "tools": [],
-   "taught_by": [
-    {
-     "id": 15725,
-     "name": "Pattern: Wicked Leather Gauntlets",
-     "vendors": [
-      "Leonard Porter",
-      "Werg Thickblade"
-     ],
-     "price": 12000
-    }
-   ]
-  },
-  "3760": {
-   "name": "Hillman's Cloak",
-   "item": {
-    "id": 3719,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 4234,
-     "name": "Heavy Leather",
-     "count": 5,
-     "price": 240
-    },
-    {
-     "id": 2321,
-     "name": "Fine Thread",
-     "count": 2,
-     "price": 100
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
   "19082": {
    "name": "Runic Leather Headband",
    "item": {
@@ -5676,13 +5448,13 @@
      "id": 8170,
      "name": "Rugged Leather",
      "count": 14,
-     "price": 1301
+     "price": 1355
     },
     {
      "id": 14047,
      "name": "Runecloth",
      "count": 10,
-     "price": 424
+     "price": 490
     },
     {
      "id": 14341,
@@ -5704,18 +5476,96 @@
     }
    ]
   },
-  "19058": {
-   "name": "Rugged Armor Kit",
+  "10507": {
+   "name": "Nightscape Headband",
    "item": {
-    "id": 15564,
+    "id": 8176,
     "count": 1
    },
    "reagents": [
     {
-     "id": 8170,
-     "name": "Rugged Leather",
+     "id": 4304,
+     "name": "Thick Leather",
      "count": 5,
-     "price": 1301
+     "price": 508
+    },
+    {
+     "id": 4291,
+     "name": "Silken Thread",
+     "count": 2,
+     "price": 500
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "10511": {
+   "name": "Turtle Scale Breastplate",
+   "item": {
+    "id": 8189,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 4304,
+     "name": "Thick Leather",
+     "count": 6,
+     "price": 508
+    },
+    {
+     "id": 8167,
+     "name": "Turtle Scale",
+     "count": 12,
+     "price": 510
+    },
+    {
+     "id": 8343,
+     "name": "Heavy Silken Thread",
+     "count": 1,
+     "price": 2000
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "20650": {
+   "name": "Thick Leather",
+   "item": {
+    "id": 4304,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 4234,
+     "name": "Heavy Leather",
+     "count": 6,
+     "price": 286
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "3756": {
+   "name": "Embossed Leather Gloves",
+   "item": {
+    "id": 4239,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 2318,
+     "name": "Light Leather",
+     "count": 3,
+     "price": 45
+    },
+    {
+     "id": 2320,
+     "name": "Coarse Thread",
+     "count": 2,
+     "price": 10
     }
    ],
    "source": "trainer",
@@ -5733,7 +5583,7 @@
      "id": 2318,
      "name": "Light Leather",
      "count": 6,
-     "price": 39
+     "price": 45
     },
     {
      "id": 2320,
@@ -5757,7 +5607,7 @@
      "id": 2319,
      "name": "Medium Leather",
      "count": 14,
-     "price": 88
+     "price": 100
     },
     {
      "id": 2321,
@@ -5770,29 +5620,23 @@
    "tools": [],
    "taught_by": []
   },
-  "7156": {
-   "name": "Guardian Gloves",
+  "10548": {
+   "name": "Nightscape Pants",
    "item": {
-    "id": 5966,
+    "id": 8193,
     "count": 1
    },
    "reagents": [
     {
-     "id": 4234,
-     "name": "Heavy Leather",
-     "count": 4,
-     "price": 240
-    },
-    {
-     "id": 4236,
-     "name": "Cured Heavy Hide",
-     "count": 1,
-     "price": null
+     "id": 4304,
+     "name": "Thick Leather",
+     "count": 14,
+     "price": 508
     },
     {
      "id": 4291,
      "name": "Silken Thread",
-     "count": 1,
+     "count": 4,
      "price": 500
     }
    ],
@@ -5836,24 +5680,24 @@
    "tools": [],
    "taught_by": []
   },
-  "10548": {
-   "name": "Nightscape Pants",
+  "10558": {
+   "name": "Nightscape Boots",
    "item": {
-    "id": 8193,
+    "id": 8197,
     "count": 1
    },
    "reagents": [
     {
      "id": 4304,
      "name": "Thick Leather",
-     "count": 14,
-     "price": 585
+     "count": 16,
+     "price": 508
     },
     {
-     "id": 4291,
-     "name": "Silken Thread",
-     "count": 4,
-     "price": 500
+     "id": 8343,
+     "name": "Heavy Silken Thread",
+     "count": 2,
+     "price": 2000
     }
    ],
    "source": "trainer",
@@ -5871,13 +5715,13 @@
      "id": 8170,
      "name": "Rugged Leather",
      "count": 20,
-     "price": 1301
+     "price": 1355
     },
     {
      "id": 15408,
      "name": "Heavy Scorpid Scale",
      "count": 10,
-     "price": 1604
+     "price": 1520
     },
     {
      "id": 14341,
@@ -5898,6 +5742,232 @@
      "price": 100000
     }
    ]
+  },
+  "2881": {
+   "name": "Light Leather",
+   "item": {
+    "id": 2318,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 2934,
+     "name": "Ruined Leather Scraps",
+     "count": 3,
+     "price": 13
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "2152": {
+   "name": "Light Armor Kit",
+   "item": {
+    "id": 2304,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 2318,
+     "name": "Light Leather",
+     "count": 1,
+     "price": 45
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "3816": {
+   "name": "Cured Light Hide",
+   "item": {
+    "id": 4231,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 783,
+     "name": "Light Hide",
+     "count": 1,
+     "price": 74
+    },
+    {
+     "id": 4289,
+     "name": "Salt",
+     "count": 1,
+     "price": 50
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "3817": {
+   "name": "Cured Medium Hide",
+   "item": {
+    "id": 4233,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 4232,
+     "name": "Medium Hide",
+     "count": 1,
+     "price": 400
+    },
+    {
+     "id": 4289,
+     "name": "Salt",
+     "count": 1,
+     "price": 50
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "3818": {
+   "name": "Cured Heavy Hide",
+   "item": {
+    "id": 4236,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 4235,
+     "name": "Heavy Hide",
+     "count": 1,
+     "price": 1135
+    },
+    {
+     "id": 4289,
+     "name": "Salt",
+     "count": 3,
+     "price": 50
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "9196": {
+   "name": "Dusky Leather Armor",
+   "item": {
+    "id": 7374,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 4234,
+     "name": "Heavy Leather",
+     "count": 10,
+     "price": 286
+    },
+    {
+     "id": 3824,
+     "name": "Shadow Oil",
+     "count": 1,
+     "price": 4066
+    },
+    {
+     "id": 2321,
+     "name": "Fine Thread",
+     "count": 2,
+     "price": 100
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "19049": {
+   "name": "Wicked Leather Gauntlets",
+   "item": {
+    "id": 15083,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 8170,
+     "name": "Rugged Leather",
+     "count": 8,
+     "price": 1355
+    },
+    {
+     "id": 2325,
+     "name": "Black Dye",
+     "count": 1,
+     "price": 1000
+    },
+    {
+     "id": 14341,
+     "name": "Rune Thread",
+     "count": 1,
+     "price": 5000
+    }
+   ],
+   "source": "recipe",
+   "tools": [],
+   "taught_by": [
+    {
+     "id": 15725,
+     "name": "Pattern: Wicked Leather Gauntlets",
+     "vendors": [
+      "Leonard Porter",
+      "Werg Thickblade"
+     ],
+     "price": 12000
+    }
+   ]
+  },
+  "19058": {
+   "name": "Rugged Armor Kit",
+   "item": {
+    "id": 15564,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 8170,
+     "name": "Rugged Leather",
+     "count": 5,
+     "price": 1355
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "7156": {
+   "name": "Guardian Gloves",
+   "item": {
+    "id": 5966,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 4234,
+     "name": "Heavy Leather",
+     "count": 4,
+     "price": 286
+    },
+    {
+     "id": 4236,
+     "name": "Cured Heavy Hide",
+     "count": 1,
+     "price": null
+    },
+    {
+     "id": 4291,
+     "name": "Silken Thread",
+     "count": 1,
+     "price": 500
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
   }
  }
 }

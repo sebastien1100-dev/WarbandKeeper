@@ -12,50 +12,58 @@
   {
    "skill": [
     50,
-    110
+    100
    ],
    "recipe": 6499,
-   "crafts": 70
-  },
-  {
-   "skill": [
-    110,
-    125
-   ],
-   "recipe": 2546,
-   "crafts": 16
-  },
-  {
-   "skill": [
-    125,
-    175
-   ],
-   "recipe": 6500,
    "crafts": 53
   },
   {
    "skill": [
+    100,
+    141
+   ],
+   "recipe": 7755,
+   "crafts": 41
+  },
+  {
+   "skill": [
+    141,
+    175
+   ],
+   "recipe": 6500,
+   "crafts": 37
+  },
+  {
+   "skill": [
     175,
-    200
+    210
    ],
    "recipe": 7828,
-   "crafts": 28
+   "crafts": 45
   },
   {
    "skill": [
-    200,
-    260
+    210,
+    215
+   ],
+   "recipe": 1247741,
+   "crafts": 8
+  },
+  {
+   "skill": [
+    215,
+    251
    ],
    "recipe": 21175,
-   "crafts": 70
+   "crafts": 39
   },
   {
    "skill": [
-    260,
+    251,
     300
    ],
    "recipe": 18243,
-   "crafts": 43
+   "crafts": 52
   }
  ],
  "sections": [
@@ -71,7 +79,7 @@
    "rank": "Journeyman",
    "skill": [
     50,
-    125
+    141
    ],
    "trainers": {
     "alliance": [
@@ -113,8 +121,8 @@
   {
    "rank": "Expert",
    "skill": [
-    125,
-    200
+    141,
+    210
    ],
    "trainers": {
     "alliance": [
@@ -137,7 +145,7 @@
   {
    "rank": "Artisan",
    "skill": [
-    200,
+    210,
     300
    ],
    "trainers": {
@@ -1574,7 +1582,7 @@
      "id": 5503,
      "name": "Clam Meat",
      "count": 1,
-     "price": 20
+     "price": 36
     },
     {
      "id": 159,
@@ -1598,7 +1606,7 @@
      "id": 5504,
      "name": "Tangy Clam Meat",
      "count": 1,
-     "price": 60
+     "price": 58
     },
     {
      "id": 2692,
@@ -1622,7 +1630,7 @@
      "id": 13759,
      "name": "Raw Nightfin Snapper",
      "count": 1,
-     "price": 133
+     "price": 90
     },
     {
      "id": 159,
@@ -1644,6 +1652,40 @@
     }
    ]
   },
+  "7755": {
+   "name": "Bristle Whisker Catfish",
+   "item": {
+    "id": 4593,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 6308,
+     "name": "Raw Bristle Whisker Catfish",
+     "count": 1,
+     "price": 6
+    }
+   ],
+   "source": "recipe",
+   "tools": [],
+   "taught_by": [
+    {
+     "id": 6330,
+     "name": "Recipe: Bristle Whisker Catfish",
+     "vendors": [
+      "Lindea Rabonne",
+      "Derak Nightfall",
+      "Naal Mistrunner",
+      "Sewa Mistrunner",
+      "Kilxx",
+      "Ronald Burch",
+      "Catherine Leland",
+      "Gritta Chumwater"
+     ],
+     "price": 1200
+    }
+   ]
+  },
   "2540": {
    "name": "Roasted Boar Meat",
    "item": {
@@ -1655,31 +1697,7 @@
      "id": 769,
      "name": "Chunk of Boar Meat",
      "count": 1,
-     "price": 33
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "2546": {
-   "name": "Dry Pork Ribs",
-   "item": {
-    "id": 2687,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 2677,
-     "name": "Boar Ribs",
-     "count": 1,
-     "price": 65
-    },
-    {
-     "id": 2678,
-     "name": "Mild Spices",
-     "count": 1,
-     "price": 2
+     "price": 45
     }
    ],
    "source": "trainer",
@@ -1732,7 +1750,25 @@
      "id": 12205,
      "name": "White Spider Meat",
      "count": 2,
-     "price": 145
+     "price": 189
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "1247741": {
+   "name": "Spinefin Halibut",
+   "item": {
+    "id": 8957,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 8959,
+     "name": "Raw Spinefin Halibut",
+     "count": 1,
+     "price": 159
     }
    ],
    "source": "trainer",

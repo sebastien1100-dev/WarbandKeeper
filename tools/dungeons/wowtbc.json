@@ -147,6 +147,76 @@
 "ilvl": 55,
 "q": 3,
 "req": 50
+},
+"287017": {
+"drop": null,
+"found": true,
+"ilvl": 53,
+"q": 3,
+"req": 48
+},
+"287018": {
+"drop": null,
+"found": true,
+"ilvl": 52,
+"q": 3,
+"req": 47
+},
+"287019": {
+"drop": null,
+"found": true,
+"ilvl": 53,
+"q": 3,
+"req": 48
+},
+"287020": {
+"drop": null,
+"found": true,
+"ilvl": 54,
+"q": 3,
+"req": 49
+},
+"287021": {
+"drop": null,
+"found": true,
+"ilvl": 53,
+"q": 3,
+"req": 48
+},
+"287022": {
+"drop": null,
+"found": true,
+"ilvl": 52,
+"q": 3,
+"req": 47
+},
+"287023": {
+"drop": null,
+"found": true,
+"ilvl": 53,
+"q": 3,
+"req": 48
+},
+"287024": {
+"drop": null,
+"found": true,
+"ilvl": 52,
+"q": 3,
+"req": 47
+},
+"287025": {
+"drop": null,
+"found": true,
+"ilvl": 54,
+"q": 3,
+"req": 49
+},
+"287026": {
+"drop": null,
+"found": true,
+"ilvl": 54,
+"q": 3,
+"req": 49
 }
 },
 "levels": [
@@ -154,7 +224,18 @@
 53
 ],
 "name": "Alcaz Prison",
-"trash": []
+"trash": [
+287020,
+287025,
+287026,
+287017,
+287019,
+287021,
+287023,
+287018,
+287022,
+287024
+]
 },
 "barrow-deeps": {
 "bosses": [
@@ -725,6 +806,20 @@
 "q": 3,
 "req": 57
 },
+"280077": {
+"drop": null,
+"found": true,
+"ilvl": 57,
+"q": 3,
+"req": 52
+},
+"280078": {
+"drop": null,
+"found": true,
+"ilvl": 57,
+"q": 3,
+"req": 52
+},
 "280079": {
 "drop": null,
 "found": true,
@@ -738,6 +833,118 @@
 "ilvl": 57,
 "q": 3,
 "req": 52
+},
+"280081": {
+"drop": null,
+"found": true,
+"ilvl": 57,
+"q": 3,
+"req": 52
+},
+"280082": {
+"drop": null,
+"found": true,
+"ilvl": 57,
+"q": 3,
+"req": 52
+},
+"280083": {
+"drop": null,
+"found": true,
+"ilvl": 57,
+"q": 3,
+"req": 52
+},
+"280084": {
+"drop": null,
+"found": true,
+"ilvl": 57,
+"q": 3,
+"req": 52
+},
+"280085": {
+"drop": null,
+"found": true,
+"ilvl": 57,
+"q": 3,
+"req": 52
+},
+"280086": {
+"drop": null,
+"found": true,
+"ilvl": 57,
+"q": 3,
+"req": 52
+},
+"2824": {
+"drop": null,
+"found": true,
+"ilvl": 53,
+"q": 4,
+"req": 48
+},
+"287028": {
+"drop": null,
+"found": true,
+"ilvl": 58,
+"q": 3,
+"req": 53
+},
+"287029": {
+"drop": null,
+"found": true,
+"ilvl": 57,
+"q": 3,
+"req": 52
+},
+"287030": {
+"drop": null,
+"found": true,
+"ilvl": 59,
+"q": 3,
+"req": 54
+},
+"287031": {
+"drop": null,
+"found": true,
+"ilvl": 58,
+"q": 3,
+"req": 53
+},
+"287032": {
+"drop": null,
+"found": true,
+"ilvl": 57,
+"q": 3,
+"req": 52
+},
+"287033": {
+"drop": null,
+"found": true,
+"ilvl": 58,
+"q": 3,
+"req": 53
+},
+"287034": {
+"drop": null,
+"found": true,
+"ilvl": 60,
+"q": 3,
+"req": 55
+},
+"287035": {
+"drop": null,
+"found": true,
+"ilvl": 59,
+"q": 3,
+"req": 54
+},
+"287036": {
+"drop": null,
+"found": true,
+"ilvl": 59,
+"q": 3,
+"req": 54
 }
 },
 "levels": [
@@ -745,7 +952,26 @@
 60
 ],
 "name": "Blackmaw Hold",
-"trash": []
+"trash": [
+287034,
+287030,
+287035,
+287036,
+287028,
+287031,
+287033,
+280077,
+280078,
+280081,
+280082,
+280083,
+280084,
+280085,
+280086,
+287029,
+287032,
+2824
+]
 },
 "blackrock-depths": {
 "bosses": [
@@ -3686,6 +3912,13 @@
 "ilvl": 33,
 "q": 3,
 "req": 28
+},
+"286992": {
+"drop": null,
+"found": true,
+"ilvl": 33,
+"q": 3,
+"req": 28
 }
 },
 "levels": [
@@ -3693,7 +3926,9 @@
 34
 ],
 "name": "City of Dalaran",
-"trash": []
+"trash": [
+286992
+]
 },
 "dire-maul-east": {
 "bosses": [
@@ -4244,6 +4479,13 @@
 18482
 ],
 "name": "Mizzle the Crafty"
+},
+{
+"items": [
+18538,
+228486
+],
+"name": "Gordok Tribute"
 }
 ],
 "items": {
@@ -4659,6 +4901,20 @@
 "ilvl": 63,
 "q": 3,
 "req": 58
+},
+"18538": {
+"drop": null,
+"found": true,
+"ilvl": 63,
+"q": 4,
+"req": 58
+},
+"228486": {
+"drop": null,
+"found": false,
+"ilvl": 0,
+"q": 1,
+"req": 0
 }
 },
 "levels": [
@@ -6120,6 +6376,13 @@
 "q": 3,
 "req": 40
 },
+"287010": {
+"drop": null,
+"found": true,
+"ilvl": 44,
+"q": 3,
+"req": 39
+},
 "287013": {
 "drop": null,
 "found": true,
@@ -6134,7 +6397,8 @@
 ],
 "name": "Krol'dok Stronghold",
 "trash": [
-287013
+287013,
+287010
 ]
 },
 "maraudon": {
@@ -10456,6 +10720,12 @@
 280025
 ],
 "name": "Nanaya"
+},
+{
+"items": [
+287041
+],
+"name": "Spiked Stegodon"
 }
 ],
 "items": {
@@ -10626,6 +10896,13 @@
 "ilvl": 63,
 "q": 3,
 "req": 58
+},
+"287041": {
+"drop": null,
+"found": true,
+"ilvl": 60,
+"q": 3,
+"req": 55
 }
 },
 "levels": [
@@ -12542,6 +12819,13 @@
 "ilvl": 40,
 "q": 3,
 "req": 35
+},
+"287002": {
+"drop": null,
+"found": true,
+"ilvl": 40,
+"q": 3,
+"req": 35
 }
 },
 "levels": [
@@ -12549,7 +12833,9 @@
 40
 ],
 "name": "The Drowned City",
-"trash": []
+"trash": [
+287002
+]
 },
 "the-stockade": {
 "bosses": [

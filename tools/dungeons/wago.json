@@ -1,5 +1,5 @@
 {
-"build": "1.60.1.71309",
+"build": "1.60.1.71346",
 "encounters": {
 "1084": [
 249,
@@ -1657,6 +1657,30 @@
 "King Gordok",
 "Roi Gordok"
 ],
+"3758": [
+230,
+3500,
+"Theldren",
+"Theldren"
+],
+"3759": [
+429,
+3250,
+"Isalien",
+"Isalien"
+],
+"3760": [
+329,
+19000,
+"Jarien and Sothos",
+"Jarien et Sothos"
+],
+"3761": [
+229,
+14000,
+"Mor Grayhoof",
+"Mor Sabot-Gris"
+],
 "422": [
 349,
 0,
@@ -2404,6 +2428,11 @@
 "Repaire des Noiregueules",
 1
 ],
+"2981": [
+"Hyjal Summit",
+"Sommet d’Hyjal",
+2
+],
 "2994": [
 "Alcaz Prison",
 "Prison d’Alcaz",
@@ -2428,6 +2457,11 @@
 "Krol'dok Stronghold",
 "Bastion Krol’dok",
 1
+],
+"3052": [
+"The Barrow Deeps",
+"Les profondeurs des Saisons",
+2
 ],
 "3065": [
 "The Hall of Thanes",

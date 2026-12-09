@@ -16,7 +16,7 @@
     54
    ],
    "recipe": 3922,
-   "crafts": 50,
+   "crafts": 46,
    "craftAll": true
   },
   {
@@ -54,19 +54,26 @@
   {
    "skill": [
     90,
-    103
+    100
    ],
    "recipe": 3926,
-   "crafts": 15
+   "crafts": 11
   },
   {
    "skill": [
-    103,
+    100,
+    102
+   ],
+   "recipe": 8334,
+   "crafts": 2
+  },
+  {
+   "skill": [
+    102,
     105
    ],
    "recipe": 3973,
-   "crafts": 3,
-   "craftAll": true
+   "crafts": 3
   },
   {
    "skill": [
@@ -108,7 +115,7 @@
     139
    ],
    "recipe": 3945,
-   "crafts": 43,
+   "crafts": 45,
    "craftAll": true
   },
   {
@@ -195,18 +202,10 @@
   {
    "skill": [
     192,
-    194
-   ],
-   "recipe": 3962,
-   "crafts": 4
-  },
-  {
-   "skill": [
-    194,
     203
    ],
    "recipe": 3967,
-   "crafts": 13
+   "crafts": 15
   },
   {
    "skill": [
@@ -2787,7 +2786,7 @@
      "id": 2842,
      "name": "Silver Bar",
      "count": 1,
-     "price": 688
+     "price": 920
     }
    ],
    "source": "trainer",
@@ -2805,7 +2804,7 @@
      "id": 2840,
      "name": "Copper Bar",
      "count": 6,
-     "price": 100
+     "price": 115
     }
    ],
    "source": "trainer",
@@ -2831,12 +2830,44 @@
      "id": 1206,
      "name": "Moss Agate",
      "count": 1,
-     "price": 720
+     "price": 699
     }
    ],
    "source": "trainer",
    "tools": [
     "Arclight Spanner"
+   ],
+   "taught_by": []
+  },
+  "8334": {
+   "name": "Practice Lock",
+   "item": {
+    "id": 6712,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 2841,
+     "name": "Bronze Bar",
+     "count": 1,
+     "price": 178
+    },
+    {
+     "id": 4359,
+     "name": "Handful of Copper Bolts",
+     "count": 2,
+     "price": null
+    },
+    {
+     "id": 2880,
+     "name": "Weak Flux",
+     "count": 1,
+     "price": 100
+    }
+   ],
+   "source": "trainer",
+   "tools": [
+    "Blacksmith Hammer"
    ],
    "taught_by": []
   },
@@ -2857,7 +2888,7 @@
      "id": 14047,
      "name": "Runecloth",
      "count": 3,
-     "price": 424
+     "price": 490
     }
    ],
    "source": "trainer",
@@ -2875,7 +2906,7 @@
      "id": 3577,
      "name": "Gold Bar",
      "count": 1,
-     "price": 1000
+     "price": 1298
     }
    ],
    "source": "trainer",
@@ -2896,7 +2927,7 @@
      "id": 7912,
      "name": "Solid Stone",
      "count": 2,
-     "price": 164
+     "price": 140
     }
    ],
    "source": "trainer",
@@ -2920,7 +2951,7 @@
      "id": 4306,
      "name": "Silk Cloth",
      "count": 1,
-     "price": 198
+     "price": 185
     }
    ],
    "source": "trainer",
@@ -2938,7 +2969,7 @@
      "id": 3859,
      "name": "Steel Bar",
      "count": 4,
-     "price": 835
+     "price": 967
     }
    ],
    "source": "trainer",
@@ -2958,13 +2989,13 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 1,
-     "price": 1018
+     "price": 1064
     },
     {
      "id": 4338,
      "name": "Mageweave Cloth",
      "count": 1,
-     "price": 500
+     "price": 533
     },
     {
      "id": 10505,
@@ -2991,7 +3022,7 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 1,
-     "price": 1018
+     "price": 1064
     },
     {
      "id": 10505,
@@ -3017,13 +3048,13 @@
      "id": 2841,
      "name": "Bronze Bar",
      "count": 2,
-     "price": 175
+     "price": 178
     },
     {
      "id": 6530,
      "name": "Nightcrawlers",
      "count": 1,
-     "price": 28
+     "price": 30
     },
     {
      "id": 4364,
@@ -3047,7 +3078,7 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 3,
-     "price": 1018
+     "price": 1064
     }
    ],
    "source": "trainer",
@@ -3068,13 +3099,13 @@
      "id": 4304,
      "name": "Thick Leather",
      "count": 6,
-     "price": 585
+     "price": 508
     },
     {
      "id": 7910,
      "name": "Star Ruby",
      "count": 2,
-     "price": 5298
+     "price": 5279
     }
    ],
    "source": "trainer",
@@ -3095,7 +3126,7 @@
      "id": 12365,
      "name": "Dense Stone",
      "count": 2,
-     "price": 336
+     "price": 600
     }
    ],
    "source": "trainer",
@@ -3113,7 +3144,7 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 2,
-     "price": 1018
+     "price": 1064
     },
     {
      "id": 10505,
@@ -3139,7 +3170,7 @@
      "id": 2835,
      "name": "Rough Stone",
      "count": 1,
-     "price": 8
+     "price": 5
     }
    ],
    "source": "trainer",
@@ -3157,13 +3188,13 @@
      "id": 12359,
      "name": "Thorium Bar",
      "count": 3,
-     "price": 1780
+     "price": 1777
     },
     {
      "id": 14047,
      "name": "Runecloth",
      "count": 1,
-     "price": 424
+     "price": 490
     }
    ],
    "source": "recipe",
@@ -3193,7 +3224,7 @@
      "id": 2840,
      "name": "Copper Bar",
      "count": 1,
-     "price": 100
+     "price": 115
     }
    ],
    "source": "trainer",
@@ -3213,7 +3244,7 @@
      "id": 2840,
      "name": "Copper Bar",
      "count": 1,
-     "price": 100
+     "price": 115
     },
     {
      "id": 4359,
@@ -3231,7 +3262,7 @@
      "id": 2589,
      "name": "Linen Cloth",
      "count": 1,
-     "price": 24
+     "price": 27
     }
    ],
    "source": "trainer",
@@ -3251,7 +3282,7 @@
      "id": 2840,
      "name": "Copper Bar",
      "count": 2,
-     "price": 100
+     "price": 115
     },
     {
      "id": 2880,
@@ -3283,7 +3314,7 @@
      "id": 9061,
      "name": "Goblin Rocket Fuel",
      "count": 1,
-     "price": 1300
+     "price": 1500
     },
     {
      "id": 10507,
@@ -3322,13 +3353,13 @@
      "id": 2840,
      "name": "Copper Bar",
      "count": 1,
-     "price": 100
+     "price": 115
     },
     {
      "id": 2589,
      "name": "Linen Cloth",
      "count": 2,
-     "price": 24
+     "price": 27
     }
    ],
    "source": "trainer",
@@ -3349,7 +3380,7 @@
      "id": 12359,
      "name": "Thorium Bar",
      "count": 6,
-     "price": 1780
+     "price": 1777
     }
    ],
    "source": "recipe",
@@ -3380,7 +3411,7 @@
      "id": 2836,
      "name": "Coarse Stone",
      "count": 1,
-     "price": 109
+     "price": 85
     }
    ],
    "source": "trainer",
@@ -3398,7 +3429,7 @@
      "id": 2841,
      "name": "Bronze Bar",
      "count": 2,
-     "price": 175
+     "price": 178
     },
     {
      "id": 2880,
@@ -3424,13 +3455,13 @@
      "id": 2841,
      "name": "Bronze Bar",
      "count": 2,
-     "price": 175
+     "price": 178
     },
     {
      "id": 2592,
      "name": "Wool Cloth",
      "count": 1,
-     "price": 118
+     "price": 134
     }
    ],
    "source": "trainer",
@@ -3451,7 +3482,7 @@
      "id": 2838,
      "name": "Heavy Stone",
      "count": 1,
-     "price": 325
+     "price": 350
     }
    ],
    "source": "trainer",
@@ -3469,19 +3500,19 @@
      "id": 2841,
      "name": "Bronze Bar",
      "count": 2,
-     "price": 175
+     "price": 178
     },
     {
      "id": 2319,
      "name": "Medium Leather",
      "count": 1,
-     "price": 88
+     "price": 100
     },
     {
      "id": 2592,
      "name": "Wool Cloth",
      "count": 1,
-     "price": 118
+     "price": 134
     }
    ],
    "source": "trainer",
@@ -3499,7 +3530,7 @@
      "id": 3575,
      "name": "Iron Bar",
      "count": 2,
-     "price": 307
+     "price": 365
     }
    ],
    "source": "trainer",
@@ -3519,7 +3550,7 @@
      "id": 3575,
      "name": "Iron Bar",
      "count": 1,
-     "price": 307
+     "price": 365
     },
     {
      "id": 10558,
@@ -3535,38 +3566,6 @@
    ],
    "taught_by": []
   },
-  "3962": {
-   "name": "Iron Grenade",
-   "item": {
-    "id": 4390,
-    "count": 3
-   },
-   "reagents": [
-    {
-     "id": 3575,
-     "name": "Iron Bar",
-     "count": 1,
-     "price": 307
-    },
-    {
-     "id": 4377,
-     "name": "Heavy Blasting Powder",
-     "count": 1,
-     "price": null
-    },
-    {
-     "id": 4306,
-     "name": "Silk Cloth",
-     "count": 1,
-     "price": 198
-    }
-   ],
-   "source": "trainer",
-   "tools": [
-    "Blacksmith Hammer"
-   ],
-   "taught_by": []
-  },
   "3967": {
    "name": "Big Iron Bomb",
    "item": {
@@ -3578,7 +3577,7 @@
      "id": 3575,
      "name": "Iron Bar",
      "count": 3,
-     "price": 307
+     "price": 365
     },
     {
      "id": 4377,

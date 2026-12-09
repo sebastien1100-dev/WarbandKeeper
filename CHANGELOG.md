@@ -54,6 +54,13 @@ _Prévu, pas encore commencé._
 - **Rares signalés à la guilde** (basse) — Un rare mort, et sur quelle couche, prévient les membres qui ont l'addon.
 - **« Qui peut fabriquer… ? » en guilde** (basse) — La recherche de recette étendue aux membres de la guilde qui ont l'addon.
 
+## v1.128.388 — 09/12/2026
+
+_Un /reload suffit._
+
+### Modifications
+- Données mises à jour depuis QuestieDB, Everloot, wago.tools, wowtbc.gg, What's Training et opendata : 4 quêtes de plus, 2 boss de plus, 3 objets de butin de plus, 3 boss de plus détectés par la fin de rencontre, 2 boss de plus avec leur nom français, 2 donjons de plus reconnus en entrant, 4 quêtes de plus avec leurs camps d'objectifs, guides de métiers revus par wowtbc.gg.
+
 ## v1.128.387 — 08/12/2026
 
 _Un /reload suffit._
