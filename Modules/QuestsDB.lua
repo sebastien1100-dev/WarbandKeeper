@@ -2351,7 +2351,7 @@ WK.QuestsDB = {
 {98209,"Bloom of the Heavens","Fleur des cieux",29,22,1,nil,nil,nil,8,55.8,270844,1200,{98208}},
 {98230,"This Land Was Their Land","Cette terre était la leur",29,22,1,nil,nil,nil,9.9,57.5,2104,235,nil,{474,98223}},
 {98240,"Crimson Crate Delivery","Livraison de caisse cramoisie",29,19,1,nil,nil,nil,8.6,55.7,2094,1200,{98072},nil,98245,nil,nil,{98245}},
-{98245,"Razormaw Needling","Travail d’aiguille tranchegueule",29,21,1,nil,nil,nil,49.4,42,270637,2350,nil,nil,nil,nil,nil,nil,nil,nil,{98240}},
+{98245,"Razormaw Needling","Travail d’aiguille tranchegueule",29,21,1,nil,nil,nil,49.4,42,270637,2350},
 {98246,"Trying Times","Période de disette",29,21,1,nil,nil,nil,49.4,42,270637,2350},
 {290,"Lifting the Curse","Levée de la malédiction",30,22,1,nil,nil,nil,10.9,59.6,1239,1200,{289},nil,292,nil,nil,{292}},
 {292,"The Eye of Paleth","L'Oeil de Paleth",30,22,1,nil,nil,nil,14.4,24,-112948,1200,{290},nil,293,nil,nil,{293}},
