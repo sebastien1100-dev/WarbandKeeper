@@ -286,7 +286,10 @@
 },
 {
 "items": [
+279495,
 278661,
+278667,
+278927,
 278928,
 278929,
 278930,
@@ -298,9 +301,11 @@
 },
 {
 "items": [
+279494,
 278614,
 278658,
 278662,
+278663,
 278914,
 278918,
 278919,
@@ -421,6 +426,13 @@
 "q": 4,
 "req": 60
 },
+"278663": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "278664": {
 "drop": null,
 "found": true,
@@ -429,6 +441,13 @@
 "req": 60
 },
 "278666": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278667": {
 "drop": null,
 "found": true,
 "ilvl": 65,
@@ -478,6 +497,13 @@
 "req": 60
 },
 "278921": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278927": {
 "drop": null,
 "found": true,
 "ilvl": 65,
@@ -625,6 +651,20 @@
 "req": 60
 },
 "279493": {
+"drop": null,
+"found": true,
+"ilvl": 75,
+"q": 4,
+"req": 60
+},
+"279494": {
+"drop": null,
+"found": true,
+"ilvl": 75,
+"q": 4,
+"req": 60
+},
+"279495": {
 "drop": null,
 "found": true,
 "ilvl": 75,
@@ -4873,8 +4913,7 @@
 },
 {
 "items": [
-18538,
-228486
+18538
 ],
 "name": "Gordok Tribute"
 }
@@ -5299,13 +5338,6 @@
 "ilvl": 63,
 "q": 4,
 "req": 58
-},
-"228486": {
-"drop": null,
-"found": false,
-"ilvl": 0,
-"q": 1,
-"req": 0
 }
 },
 "levels": [
@@ -6546,6 +6578,8 @@
 },
 {
 "items": [
+278497,
+278216,
 278217,
 278236,
 278237,
@@ -6568,6 +6602,7 @@
 },
 {
 "items": [
+278498,
 278218,
 278254,
 278255,
@@ -6582,7 +6617,9 @@
 278267,
 278268,
 278269,
+278520,
 278526,
+278539,
 279489
 ],
 "name": "Time-Lost Battalion"
@@ -6603,7 +6640,10 @@
 278295,
 278296,
 278297,
-278546
+278298,
+278537,
+278546,
+278547
 ],
 "name": "Sylvestris Dusksong"
 },
@@ -6647,18 +6687,23 @@
 278440,
 278441,
 278442,
+278545,
 279491,
+279492,
 280206
 ],
 "name": "Gharalis the Abyssal"
 },
 {
 "items": [
+278505,
 278229,
+278445,
 278449,
 278450,
 278453,
 278463,
+278474,
 279028,
 279029,
 279030
@@ -6667,7 +6712,10 @@
 },
 {
 "items": [
+278501,
+278222,
 278312,
+278313,
 278314,
 278315,
 278316,
@@ -6676,6 +6724,7 @@
 278319,
 278320,
 278480,
+278541,
 278542
 ],
 "name": "Elder Minderel"
@@ -6697,15 +6746,19 @@
 278309,
 278310,
 278311,
-278524
+278524,
+278538
 ],
 "name": "Anara Chillwind"
 },
 {
 "items": [
+278502,
 278224,
 278389,
 278390,
+278410,
+278411,
 278412,
 278451,
 279040,
@@ -6716,12 +6769,19 @@
 },
 {
 "items": [
-278455
+278506,
+278443,
+278455,
+278456,
+279488,
+279490
 ],
 "name": "Council of Thorns"
 },
 {
 "items": [
+278488,
+278477,
 279024,
 279025,
 279026,
@@ -6738,10 +6798,48 @@
 278461,
 278464,
 278473,
-278474,
 278475
 ],
 "name": "Nythus the Dreambound"
+},
+{
+"items": [
+278499,
+278507,
+278223,
+278321,
+278322,
+278323,
+278392,
+278393,
+278407,
+278408,
+278409,
+278427,
+278444,
+278446,
+278447,
+278448,
+278452,
+278454,
+278457,
+278458,
+278460,
+278476,
+278478,
+278481,
+278487,
+278495,
+278522,
+278540,
+278544,
+279487,
+280205,
+280209,
+280211,
+291869
+],
+"name": "Unknown"
 }
 ],
 "items": {
@@ -6857,6 +6955,13 @@
 "q": 4,
 "req": 60
 },
+"278216": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "278217": {
 "drop": null,
 "found": true,
@@ -6886,6 +6991,20 @@
 "req": 60
 },
 "278221": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278222": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278223": {
 "drop": null,
 "found": true,
 "ilvl": 65,
@@ -7179,6 +7298,13 @@
 "q": 4,
 "req": 60
 },
+"278298": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "278299": {
 "drop": null,
 "found": true,
@@ -7277,6 +7403,13 @@
 "q": 4,
 "req": 60
 },
+"278313": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "278314": {
 "drop": null,
 "found": true,
@@ -7326,6 +7459,27 @@
 "q": 4,
 "req": 60
 },
+"278321": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278322": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278323": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "278389": {
 "drop": null,
 "found": true,
@@ -7334,6 +7488,20 @@
 "req": 60
 },
 "278390": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278392": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278393": {
 "drop": null,
 "found": true,
 "ilvl": 65,
@@ -7355,6 +7523,41 @@
 "req": 60
 },
 "278405": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278407": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278408": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278409": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278410": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278411": {
 "drop": null,
 "found": true,
 "ilvl": 65,
@@ -7446,6 +7649,13 @@
 "req": 60
 },
 "278426": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278427": {
 "drop": null,
 "found": true,
 "ilvl": 65,
@@ -7550,6 +7760,48 @@
 "q": 4,
 "req": 60
 },
+"278443": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278444": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278445": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278446": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278447": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278448": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "278449": {
 "drop": null,
 "found": true,
@@ -7571,6 +7823,13 @@
 "q": 4,
 "req": 60
 },
+"278452": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "278453": {
 "drop": null,
 "found": true,
@@ -7578,7 +7837,42 @@
 "q": 4,
 "req": 60
 },
+"278454": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "278455": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278456": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278457": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278458": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278460": {
 "drop": null,
 "found": true,
 "ilvl": 65,
@@ -7627,7 +7921,56 @@
 "q": 4,
 "req": 60
 },
+"278476": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278477": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278478": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "278480": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278481": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278487": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278488": {
+"drop": null,
+"found": true,
+"ilvl": 75,
+"q": 4,
+"req": 60
+},
+"278495": {
 "drop": null,
 "found": true,
 "ilvl": 65,
@@ -7641,7 +7984,42 @@
 "q": 4,
 "req": 60
 },
+"278497": {
+"drop": null,
+"found": true,
+"ilvl": 75,
+"q": 4,
+"req": 60
+},
+"278498": {
+"drop": null,
+"found": true,
+"ilvl": 75,
+"q": 4,
+"req": 60
+},
+"278499": {
+"drop": null,
+"found": true,
+"ilvl": 75,
+"q": 4,
+"req": 60
+},
 "278500": {
+"drop": null,
+"found": true,
+"ilvl": 75,
+"q": 4,
+"req": 60
+},
+"278501": {
+"drop": null,
+"found": true,
+"ilvl": 75,
+"q": 4,
+"req": 60
+},
+"278502": {
 "drop": null,
 "found": true,
 "ilvl": 75,
@@ -7656,6 +8034,27 @@
 "req": 60
 },
 "278504": {
+"drop": null,
+"found": true,
+"ilvl": 75,
+"q": 4,
+"req": 60
+},
+"278505": {
+"drop": null,
+"found": true,
+"ilvl": 75,
+"q": 4,
+"req": 60
+},
+"278506": {
+"drop": null,
+"found": true,
+"ilvl": 75,
+"q": 4,
+"req": 60
+},
+"278507": {
 "drop": null,
 "found": true,
 "ilvl": 75,
@@ -7711,6 +8110,20 @@
 "q": 4,
 "req": 60
 },
+"278520": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278522": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "278524": {
 "drop": null,
 "found": true,
@@ -7725,6 +8138,41 @@
 "q": 4,
 "req": 60
 },
+"278537": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278538": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278539": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278540": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278541": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "278542": {
 "drop": null,
 "found": true,
@@ -7732,7 +8180,28 @@
 "q": 4,
 "req": 60
 },
+"278544": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278545": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "278546": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278547": {
 "drop": null,
 "found": true,
 "ilvl": 65,
@@ -7823,7 +8292,28 @@
 "q": 4,
 "req": 60
 },
+"279487": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"279488": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "279489": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"279490": {
 "drop": null,
 "found": true,
 "ilvl": 65,
@@ -7837,7 +8327,77 @@
 "q": 4,
 "req": 60
 },
+"279492": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"279513": {
+"drop": null,
+"found": true,
+"ilvl": 62,
+"q": 4,
+"req": 57
+},
+"279514": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"279515": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"279516": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"279517": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"279518": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"280205": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
 "280206": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"280209": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
+},
+"280211": {
 "drop": null,
 "found": true,
 "ilvl": 65,
@@ -7850,6 +8410,13 @@
 "ilvl": 65,
 "q": 4,
 "req": 60
+},
+"291869": {
+"drop": null,
+"found": true,
+"ilvl": 65,
+"q": 4,
+"req": 60
 }
 },
 "levels": [
@@ -7857,7 +8424,14 @@
 60
 ],
 "name": "Hyjal Summit",
-"trash": []
+"trash": [
+279514,
+279515,
+279516,
+279517,
+279518,
+279513
+]
 },
 "krol-dok-stronghold": {
 "bosses": [
@@ -12913,9 +13487,7 @@
 22301,
 22327,
 22328,
-22329,
-228547,
-228548
+22329
 ],
 "name": "Sothon and Jarien's Heirlooms"
 }
@@ -13844,20 +14416,6 @@
 "ilvl": 63,
 "q": 3,
 "req": 58
-},
-"228547": {
-"drop": null,
-"found": false,
-"ilvl": 0,
-"q": 1,
-"req": 0
-},
-"228548": {
-"drop": null,
-"found": false,
-"ilvl": 0,
-"q": 1,
-"req": 0
 },
 "23124": {
 "drop": null,

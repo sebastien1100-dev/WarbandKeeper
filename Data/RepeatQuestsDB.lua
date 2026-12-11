@@ -622,6 +622,7 @@ WK.RepeatQuests = {
 [92811]={"Economic Warfare","Guerre économique",60,1,0,1443,nil,nil,nil,nil,nil,"93:750,92:-3750"},
 [92812]={"Economic Warfare","Guerre économique",60,1,2,1443,nil,nil,nil,nil,nil,"92:750,93:-3750"},
 [93459]={"More Al'Aketh Ears",nil,13,8,0,2521,nil,nil,nil,nil,nil,"2758:200"},
+[93862]={"Crate Return","Retour de caisse",60,1,0,1413,256386,50,29.2,nil,nil,"2586:50,2587:50"},
 [94472]={"Earth Sapta",nil,4,4,1,1426,257446,28.8,66.2},
 [94473]={"Fire Sapta",nil,13,10,1,1432,257808,32.2,66.0},
 [94616]={"Water Sapta",nil,20,20,1,1432,258043,41.8,19},
