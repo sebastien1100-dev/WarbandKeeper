@@ -1,5 +1,5 @@
 {
-"build": "1.60.1.71309",
+"build": "1.60.1.71346",
 "credit": "Game data © Blizzard Entertainment, Inc., read from the public client; not under Everloot's licence. Column names from WoWDBDefs (https://github.com/wowdev/WoWDBDefs), CC BY-SA 4.0.",
 "instances": {
 "109": [
@@ -252,6 +252,10 @@
 [
 3070,
 "Lord Valthalak"
+],
+[
+3761,
+"Mor Grayhoof"
 ]
 ],
 "230": [
@@ -270,6 +274,10 @@
 [
 230,
 "Ring of Law"
+],
+[
+3758,
+"Theldren"
 ],
 [
 231,
@@ -794,6 +802,10 @@
 [
 2800,
 "Stonespine"
+],
+[
+3760,
+"Jarien and Sothos"
 ]
 ],
 "33": [
@@ -1004,6 +1016,10 @@
 [
 346,
 "Alzzin the Wildshaper"
+],
+[
+3759,
+"Isalien"
 ],
 [
 350,
