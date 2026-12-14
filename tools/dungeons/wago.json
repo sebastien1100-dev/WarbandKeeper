@@ -1,5 +1,5 @@
 {
-"build": "1.60.1.71346",
+"build": "1.60.1.71427",
 "encounters": {
 "1084": [
 249,
@@ -1243,6 +1243,84 @@
 "Unbound Spirit",
 "Esprit délié"
 ],
+"3337": [
+2981,
+0,
+"Bandalar, Summit Guardian",
+"Bandalar, gardien du sommet"
+],
+"3338": [
+2981,
+1000,
+"Old Gloomlurker",
+"Vieux Sombrerôdeur"
+],
+"3339": [
+2981,
+2000,
+"Time-Lost Battalion",
+"Bataillon perdu dans le temps"
+],
+"3340": [
+2981,
+3000,
+"Sylvestris and Stormwraith",
+"Sylvestris et Voltombre"
+],
+"3341": [
+2981,
+4000,
+"Priestess of the Eclipse",
+"Prêtresse de l’éclipse"
+],
+"3342": [
+2981,
+5000,
+"The Restoration of Ala'ro",
+"La restauration d’Ala’ro"
+],
+"3343": [
+2981,
+6000,
+"Tracker Stillwind",
+"Pisteur Mortebrise"
+],
+"3344": [
+2981,
+7000,
+"Ancient of Decay",
+"Ancien de la putréfaction"
+],
+"3345": [
+2981,
+8000,
+"Gharalis the Abyssal",
+"Gharalis l’Abyssal"
+],
+"3346": [
+2981,
+9000,
+"Kathris the Haunted",
+"Kathris la Hantée"
+],
+"3347": [
+2981,
+10000,
+"Council of Thorns",
+"Conseil des Épines"
+],
+"3348": [
+2981,
+11000,
+"Nythus the Dreambound",
+"Nythus le Ligerêve"
+],
+"3349": [
+2981,
+12000,
+"The Wild King",
+"Le roi sauvage"
+],
 "3353": [
 2999,
 0,
@@ -1381,6 +1459,12 @@
 "Alzzin the Wildshaper",
 "Alzzin le Modeleur"
 ],
+"3462": [
+3049,
+0,
+"Archimonde's Fall",
+"Chute d’Archimonde"
+],
 "347": [
 429,
 4000,
@@ -1441,11 +1525,65 @@
 "Relic Guardian",
 "Gardien des reliques"
 ],
+"3483": [
+3052,
+0,
+"Well of Sorrow",
+"Puits du chagrin"
+],
+"3484": [
+3052,
+1000,
+"Amethrax",
+"Améthrax"
+],
+"3485": [
+3052,
+2000,
+"Torment of the Sayaad",
+"Tourment des Sayaads"
+],
+"3486": [
+3052,
+1750,
+"Elder Tangleclaw",
+"Ancien Griffe-nouée"
+],
+"3487": [
+3052,
+4000,
+"Del'lynar Songwood",
+"Del’lynar Chantebois"
+],
+"3488": [
+3052,
+9000,
+"Umbrinoth",
+"Umbrinoth"
+],
+"3489": [
+3052,
+1500,
+"Khalith the Dreadspinner",
+"Khalith la Tisseffroi"
+],
 "349": [
 429,
 6000,
 "Immol'thar",
 "Immol’thar"
+],
+"3490": [
+3052,
+7000,
+"Sonya Darkhallow",
+"Sonya Sanctombre"
+],
+"3491": [
+3052,
+-1000,
+"Chillhowl",
+"Froidhurle"
 ],
 "3493": [
 3065,
@@ -2456,6 +2594,11 @@
 "3039": [
 "Krol'dok Stronghold",
 "Bastion Krol’dok",
+1
+],
+"3049": [
+"Archimonde's Fall",
+"Chute d’Archimonde",
 1
 ],
 "3052": [
