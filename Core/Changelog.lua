@@ -8,6 +8,12 @@ local ADDON_NAME, WK = ...
 -- La plus récente en premier.
 WK.Changelog = {
     {
+        version = "1.128.395", date = "16/12/2026",
+        changed = {
+            "Données mises à jour depuis QuestieDB, Everloot, wago.tools, wowtbc.gg, What's Training et opendata : 1 boss de plus, 9 objets de butin de plus, 1 boss de plus détectés par la fin de rencontre, 1 boss de plus avec leur nom français.",
+        },
+    },
+    {
         version = "1.128.394", date = "16/12/2026",
         changed = {
             "Données mises à jour depuis QuestieDB, Everloot, wago.tools, wowtbc.gg, What's Training et opendata : 2 quêtes retirées, 2 objets de butin de plus.",

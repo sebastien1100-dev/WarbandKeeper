@@ -315,16 +315,33 @@
 "name": "Amethrax"
 },
 {
-"items": [],
+"items": [
+278937,
+278975
+],
 "name": "Del'lynar Songwood"
 },
 {
-"items": [],
+"items": [
+278916,
+278964,
+278969
+],
 "name": "Ravus and Darlissa"
 },
 {
-"items": [],
+"items": [
+278977
+],
 "name": "Sonya Darkhallow"
+},
+{
+"items": [
+278913,
+278946,
+278988
+],
+"name": "Umbrinoth"
 }
 ],
 "items": {
@@ -468,10 +485,24 @@
 "q": 4,
 "req": 60
 },
+"278913": {
+"drop": null,
+"found": true,
+"ilvl": 72,
+"q": 4,
+"req": 60
+},
 "278914": {
 "drop": null,
 "found": true,
 "ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278916": {
+"drop": null,
+"found": true,
+"ilvl": 70,
 "q": 4,
 "req": 60
 },
@@ -573,6 +604,13 @@
 "q": 4,
 "req": 60
 },
+"278937": {
+"drop": null,
+"found": true,
+"ilvl": 70,
+"q": 4,
+"req": 60
+},
 "278938": {
 "drop": null,
 "found": true,
@@ -591,6 +629,13 @@
 "drop": null,
 "found": true,
 "ilvl": 68,
+"q": 4,
+"req": 60
+},
+"278946": {
+"drop": null,
+"found": true,
+"ilvl": 72,
 "q": 4,
 "req": 60
 },
@@ -640,6 +685,41 @@
 "drop": null,
 "found": true,
 "ilvl": 65,
+"q": 4,
+"req": 60
+},
+"278964": {
+"drop": null,
+"found": true,
+"ilvl": 70,
+"q": 4,
+"req": 60
+},
+"278969": {
+"drop": null,
+"found": true,
+"ilvl": 70,
+"q": 4,
+"req": 60
+},
+"278975": {
+"drop": null,
+"found": true,
+"ilvl": 70,
+"q": 4,
+"req": 60
+},
+"278977": {
+"drop": null,
+"found": true,
+"ilvl": 72,
+"q": 4,
+"req": 60
+},
+"278988": {
+"drop": null,
+"found": true,
+"ilvl": 72,
 "q": 4,
 "req": 60
 },
