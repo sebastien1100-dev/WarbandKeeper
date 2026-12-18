@@ -4,77 +4,69 @@
   {
    "skill": [
     1,
-    48
+    45
    ],
    "recipe": 2963,
-   "crafts": 148,
+   "crafts": 136,
    "craftAll": true
   },
   {
    "skill": [
-    48,
+    45,
     55
    ],
    "recipe": 8776,
-   "crafts": 8
+   "crafts": 11
   },
   {
    "skill": [
     55,
-    77
+    82
    ],
    "recipe": 2964,
-   "crafts": 25,
+   "crafts": 98,
    "craftAll": true
   },
   {
    "skill": [
-    77,
-    97
+    82,
+    98
    ],
    "recipe": 3845,
-   "crafts": 28
+   "crafts": 25
   },
   {
    "skill": [
-    97,
+    98,
     100
    ],
    "recipe": 3848,
-   "crafts": 3
+   "crafts": 2
   },
   {
    "skill": [
     100,
-    120
+    119
    ],
    "recipe": 3839,
-   "crafts": 211,
+   "crafts": 177,
    "craftAll": true
   },
   {
    "skill": [
-    120,
-    124
+    119,
+    137
    ],
    "recipe": 3852,
-   "crafts": 4
+   "crafts": 23
   },
   {
    "skill": [
-    124,
-    129
-   ],
-   "recipe": 8760,
-   "crafts": 5
-  },
-  {
-   "skill": [
-    129,
+    137,
     140
    ],
    "recipe": 3813,
-   "crafts": 11
+   "crafts": 3
   },
   {
    "skill": [
@@ -88,18 +80,26 @@
   {
    "skill": [
     149,
-    160
+    158
    ],
-   "recipe": 8772,
-   "crafts": 11
+   "recipe": 8766,
+   "crafts": 9
   },
   {
    "skill": [
-    160,
+    158,
+    163
+   ],
+   "recipe": 3861,
+   "crafts": 5
+  },
+  {
+   "skill": [
+    163,
     188
    ],
    "recipe": 8799,
-   "crafts": 31
+   "crafts": 28
   },
   {
    "skill": [
@@ -164,7 +164,7 @@
    "rank": "Journeyman",
    "skill": [
     55,
-    129
+    137
    ],
    "trainers": {
     "alliance": [
@@ -206,7 +206,7 @@
   {
    "rank": "Expert",
    "skill": [
-    129,
+    137,
     200
    ],
    "trainers": {
@@ -4270,6 +4270,15 @@
    "vendors": []
   },
   {
+   "id": 1277784,
+   "out": 266150,
+   "learn": 300,
+   "src": "recipe",
+   "recipe": 266137,
+   "price": null,
+   "vendors": []
+  },
+  {
    "id": 1292941,
    "out": 273904,
    "learn": 300,
@@ -4521,7 +4530,7 @@
      "id": 14047,
      "name": "Runecloth",
      "count": 5,
-     "price": 490
+     "price": 499
     }
    ],
    "source": "trainer",
@@ -4552,42 +4561,6 @@
    "tools": [],
    "taught_by": []
   },
-  "8772": {
-   "name": "Crimson Silk Belt",
-   "item": {
-    "id": 7055,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 4305,
-     "name": "Bolt of Silk Cloth",
-     "count": 4,
-     "price": null
-    },
-    {
-     "id": 7071,
-     "name": "Iron Buckle",
-     "count": 1,
-     "price": 325
-    },
-    {
-     "id": 2604,
-     "name": "Red Dye",
-     "count": 2,
-     "price": 50
-    },
-    {
-     "id": 4291,
-     "name": "Silken Thread",
-     "count": 1,
-     "price": 500
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
   "3845": {
    "name": "Soft-soled Linen Boots",
    "item": {
@@ -4605,7 +4578,7 @@
      "id": 2318,
      "name": "Light Leather",
      "count": 2,
-     "price": 45
+     "price": 33
     },
     {
      "id": 2321,
@@ -4635,7 +4608,7 @@
      "id": 4234,
      "name": "Heavy Leather",
      "count": 2,
-     "price": 286
+     "price": 222
     },
     {
      "id": 2321,
@@ -4797,7 +4770,7 @@
      "id": 8170,
      "name": "Rugged Leather",
      "count": 4,
-     "price": 1355
+     "price": 1189
     },
     {
      "id": 14341,
@@ -4836,13 +4809,13 @@
      "id": 11176,
      "name": "Dream Dust",
      "count": 4,
-     "price": 1969
+     "price": 2169
     },
     {
      "id": 7910,
      "name": "Star Ruby",
      "count": 1,
-     "price": 5279
+     "price": 5399
     },
     {
      "id": 14341,
@@ -4873,7 +4846,7 @@
      "id": 2589,
      "name": "Linen Cloth",
      "count": 2,
-     "price": 27
+     "price": 20
     }
    ],
    "source": "trainer",
@@ -4891,7 +4864,37 @@
      "id": 2592,
      "name": "Wool Cloth",
      "count": 3,
-     "price": 134
+     "price": 101
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "3861": {
+   "name": "Long Silken Cloak",
+   "item": {
+    "id": 4326,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 4305,
+     "name": "Bolt of Silk Cloth",
+     "count": 4,
+     "price": null
+    },
+    {
+     "id": 3827,
+     "name": "Mana Potion",
+     "count": 1,
+     "price": 207
+    },
+    {
+     "id": 4291,
+     "name": "Silken Thread",
+     "count": 1,
+     "price": 500
     }
    ],
    "source": "trainer",
@@ -4922,36 +4925,6 @@
    "tools": [],
    "taught_by": []
   },
-  "8760": {
-   "name": "Azure Silk Hood",
-   "item": {
-    "id": 7048,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 4305,
-     "name": "Bolt of Silk Cloth",
-     "count": 2,
-     "price": null
-    },
-    {
-     "id": 6260,
-     "name": "Blue Dye",
-     "count": 2,
-     "price": 50
-    },
-    {
-     "id": 2321,
-     "name": "Fine Thread",
-     "count": 1,
-     "price": 100
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
   "3865": {
    "name": "Bolt of Mageweave",
    "item": {
@@ -4963,7 +4936,49 @@
      "id": 4338,
      "name": "Mageweave Cloth",
      "count": 5,
-     "price": 533
+     "price": 538
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "8766": {
+   "name": "Azure Silk Belt",
+   "item": {
+    "id": 7052,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 4305,
+     "name": "Bolt of Silk Cloth",
+     "count": 4,
+     "price": null
+    },
+    {
+     "id": 7070,
+     "name": "Elemental Water",
+     "count": 1,
+     "price": 898
+    },
+    {
+     "id": 6260,
+     "name": "Blue Dye",
+     "count": 2,
+     "price": 50
+    },
+    {
+     "id": 2321,
+     "name": "Fine Thread",
+     "count": 2,
+     "price": 100
+    },
+    {
+     "id": 7071,
+     "name": "Iron Buckle",
+     "count": 1,
+     "price": 158
     }
    ],
    "source": "trainer",
@@ -4981,7 +4996,7 @@
      "id": 4306,
      "name": "Silk Cloth",
      "count": 4,
-     "price": 185
+     "price": 200
     }
    ],
    "source": "trainer",

@@ -21,26 +21,18 @@
   {
    "skill": [
     70,
-    71
-   ],
-   "recipe": 2661,
-   "crafts": 1
-  },
-  {
-   "skill": [
-    71,
-    76
+    75
    ],
    "recipe": 3324,
    "crafts": 5
   },
   {
    "skill": [
-    76,
+    75,
     80
    ],
    "recipe": 7818,
-   "crafts": 4
+   "crafts": 5
   },
   {
    "skill": [
@@ -64,7 +56,7 @@
     110
    ],
    "recipe": 3337,
-   "crafts": 16,
+   "crafts": 15,
    "craftAll": true
   },
   {
@@ -94,51 +86,43 @@
   {
    "skill": [
     140,
-    156
+    155
    ],
    "recipe": 3506,
-   "crafts": 16
+   "crafts": 15
   },
   {
    "skill": [
-    156,
+    155,
     175
    ],
    "recipe": 3501,
-   "crafts": 23
+   "crafts": 24
   },
   {
    "skill": [
     175,
-    179
-   ],
-   "recipe": 9918,
-   "crafts": 6
-  },
-  {
-   "skill": [
-    179,
     185
    ],
    "recipe": 9920,
-   "crafts": 105,
+   "crafts": 173,
    "craftAll": true
   },
   {
    "skill": [
     185,
-    207
+    217
    ],
    "recipe": 9993,
-   "crafts": 22
+   "crafts": 34
   },
   {
    "skill": [
-    207,
+    217,
     225
    ],
    "recipe": 10001,
-   "crafts": 18
+   "crafts": 8
   },
   {
    "skill": [
@@ -159,18 +143,18 @@
   {
    "skill": [
     243,
-    251
+    259
    ],
    "recipe": 10011,
-   "crafts": 8
+   "crafts": 19
   },
   {
    "skill": [
-    251,
+    259,
     273
    ],
    "recipe": 16649,
-   "crafts": 25
+   "crafts": 17
   },
   {
    "skill": [
@@ -245,7 +229,7 @@
    "rank": "Expert",
    "skill": [
     125,
-    207
+    217
    ],
    "trainers": {
     "alliance": [
@@ -267,7 +251,7 @@
   {
    "rank": "Artisan",
    "skill": [
-    207,
+    217,
     300
    ],
    "trainers": {
@@ -4266,6 +4250,15 @@
    "vendors": []
   },
   {
+   "id": 1277780,
+   "out": 266145,
+   "learn": 300,
+   "src": "recipe",
+   "recipe": 266133,
+   "price": null,
+   "vendors": []
+  },
+  {
    "id": 1292945,
    "out": 273908,
    "learn": 300,
@@ -4560,6 +4553,44 @@
  "skillOnly": [],
  "craftedTools": {},
  "recipes": {
+  "8768": {
+   "name": "Iron Buckle",
+   "item": {
+    "id": 7071,
+    "count": 2
+   },
+   "reagents": [
+    {
+     "id": 3575,
+     "name": "Iron Bar",
+     "count": 1,
+     "price": 369
+    }
+   ],
+   "source": "trainer",
+   "tools": [
+    "Blacksmith Hammer"
+   ],
+   "taught_by": []
+  },
+  "9920": {
+   "name": "Solid Grinding Stone",
+   "item": {
+    "id": 7966,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 7912,
+     "name": "Solid Stone",
+     "count": 4,
+     "price": 185
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
   "16641": {
    "name": "Dense Sharpening Stone",
    "item": {
@@ -4571,7 +4602,25 @@
      "id": 12365,
      "name": "Dense Stone",
      "count": 1,
-     "price": 600
+     "price": 480
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "2660": {
+   "name": "Rough Sharpening Stone",
+   "item": {
+    "id": 2862,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 2835,
+     "name": "Rough Stone",
+     "count": 1,
+     "price": 6
     }
    ],
    "source": "trainer",
@@ -4589,7 +4638,7 @@
      "id": 2838,
      "name": "Heavy Stone",
      "count": 3,
-     "price": 350
+     "price": 410
     }
    ],
    "source": "trainer",
@@ -4607,7 +4656,7 @@
      "id": 2842,
      "name": "Silver Bar",
      "count": 1,
-     "price": 920
+     "price": 675
     },
     {
      "id": 3470,
@@ -4633,13 +4682,13 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 12,
-     "price": 1064
+     "price": 1109
     },
     {
      "id": 3864,
      "name": "Citrine",
      "count": 2,
-     "price": 900
+     "price": 845
     },
     {
      "id": 7966,
@@ -4651,7 +4700,53 @@
      "id": 4234,
      "name": "Heavy Leather",
      "count": 4,
-     "price": 286
+     "price": 222
+    }
+   ],
+   "source": "trainer",
+   "tools": [
+    "Blacksmith Hammer"
+   ],
+   "taught_by": []
+  },
+  "2668": {
+   "name": "Rough Bronze Leggings",
+   "item": {
+    "id": 2865,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 2841,
+     "name": "Bronze Bar",
+     "count": 6,
+     "price": 193
+    }
+   ],
+   "source": "trainer",
+   "tools": [
+    "Blacksmith Hammer"
+   ],
+   "taught_by": []
+  },
+  "3501": {
+   "name": "Green Iron Bracers",
+   "item": {
+    "id": 3835,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 3575,
+     "name": "Iron Bar",
+     "count": 6,
+     "price": 369
+    },
+    {
+     "id": 2605,
+     "name": "Green Dye",
+     "count": 1,
+     "price": 100
     }
    ],
    "source": "trainer",
@@ -4671,13 +4766,13 @@
      "id": 12359,
      "name": "Thorium Bar",
      "count": 20,
-     "price": 1777
+     "price": 2449
     },
     {
      "id": 7910,
      "name": "Star Ruby",
      "count": 1,
-     "price": 5279
+     "price": 5399
     }
    ],
    "source": "recipe",
@@ -4704,19 +4799,19 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 16,
-     "price": 1064
+     "price": 1109
     },
     {
      "id": 7971,
      "name": "Black Pearl",
      "count": 1,
-     "price": 1099
+     "price": 2295
     },
     {
      "id": 1210,
      "name": "Shadowgem",
      "count": 4,
-     "price": 300
+     "price": 322
     },
     {
      "id": 7966,
@@ -4728,116 +4823,7 @@
      "id": 4304,
      "name": "Thick Leather",
      "count": 2,
-     "price": 508
-    }
-   ],
-   "source": "trainer",
-   "tools": [
-    "Blacksmith Hammer"
-   ],
-   "taught_by": []
-  },
-  "16657": {
-   "name": "Imperial Plate Boots",
-   "item": {
-    "id": 12426,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 12359,
-     "name": "Thorium Bar",
-     "count": 34,
-     "price": 1777
-    },
-    {
-     "id": 7910,
-     "name": "Star Ruby",
-     "count": 1,
-     "price": 5279
-    },
-    {
-     "id": 7909,
-     "name": "Aquamarine",
-     "count": 1,
-     "price": 1599
-    }
-   ],
-   "source": "recipe",
-   "tools": [
-    "Blacksmith Hammer"
-   ],
-   "taught_by": [
-    {
-     "id": 12700,
-     "name": "Plans: Imperial Plate Boots",
-     "vendors": [],
-     "price": 25000
-    }
-   ]
-  },
-  "10011": {
-   "name": "Blight",
-   "item": {
-    "id": 7959,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 3860,
-     "name": "Mithril Bar",
-     "count": 28,
-     "price": 1064
-    },
-    {
-     "id": 7972,
-     "name": "Ichor of Undeath",
-     "count": 10,
-     "price": 398
-    },
-    {
-     "id": 6037,
-     "name": "Truesilver Bar",
-     "count": 10,
-     "price": 2784
-    },
-    {
-     "id": 7966,
-     "name": "Solid Grinding Stone",
-     "count": 6,
-     "price": null
-    },
-    {
-     "id": 4304,
-     "name": "Thick Leather",
-     "count": 6,
-     "price": 508
-    }
-   ],
-   "source": "trainer",
-   "tools": [
-    "Blacksmith Hammer"
-   ],
-   "taught_by": []
-  },
-  "3501": {
-   "name": "Green Iron Bracers",
-   "item": {
-    "id": 3835,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 3575,
-     "name": "Iron Bar",
-     "count": 6,
-     "price": 365
-    },
-    {
-     "id": 2605,
-     "name": "Green Dye",
-     "count": 1,
-     "price": 100
+     "price": 469
     }
    ],
    "source": "trainer",
@@ -4857,7 +4843,7 @@
      "id": 3575,
      "name": "Iron Bar",
      "count": 8,
-     "price": 365
+     "price": 369
     },
     {
      "id": 3486,
@@ -4878,6 +4864,45 @@
    ],
    "taught_by": []
   },
+  "16657": {
+   "name": "Imperial Plate Boots",
+   "item": {
+    "id": 12426,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 12359,
+     "name": "Thorium Bar",
+     "count": 34,
+     "price": 2449
+    },
+    {
+     "id": 7910,
+     "name": "Star Ruby",
+     "count": 1,
+     "price": 5399
+    },
+    {
+     "id": 7909,
+     "name": "Aquamarine",
+     "count": 1,
+     "price": 1399
+    }
+   ],
+   "source": "recipe",
+   "tools": [
+    "Blacksmith Hammer"
+   ],
+   "taught_by": [
+    {
+     "id": 12700,
+     "name": "Plans: Imperial Plate Boots",
+     "vendors": [],
+     "price": 25000
+    }
+   ]
+  },
   "2742": {
    "name": "Bronze Shortsword",
    "item": {
@@ -4889,7 +4914,7 @@
      "id": 2841,
      "name": "Bronze Bar",
      "count": 5,
-     "price": 178
+     "price": 193
     },
     {
      "id": 2880,
@@ -4901,154 +4926,7 @@
      "id": 2319,
      "name": "Medium Leather",
      "count": 2,
-     "price": 100
-    }
-   ],
-   "source": "trainer",
-   "tools": [
-    "Blacksmith Hammer"
-   ],
-   "taught_by": []
-  },
-  "9918": {
-   "name": "Solid Sharpening Stone",
-   "item": {
-    "id": 7964,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 7912,
-     "name": "Solid Stone",
-     "count": 1,
-     "price": 140
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "8768": {
-   "name": "Iron Buckle",
-   "item": {
-    "id": 7071,
-    "count": 2
-   },
-   "reagents": [
-    {
-     "id": 3575,
-     "name": "Iron Bar",
-     "count": 1,
-     "price": 365
-    }
-   ],
-   "source": "trainer",
-   "tools": [
-    "Blacksmith Hammer"
-   ],
-   "taught_by": []
-  },
-  "9920": {
-   "name": "Solid Grinding Stone",
-   "item": {
-    "id": 7966,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 7912,
-     "name": "Solid Stone",
-     "count": 4,
-     "price": 140
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "16730": {
-   "name": "Imperial Plate Leggings",
-   "item": {
-    "id": 12429,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 12359,
-     "name": "Thorium Bar",
-     "count": 44,
-     "price": 1777
-    },
-    {
-     "id": 7910,
-     "name": "Star Ruby",
-     "count": 2,
-     "price": 5279
-    }
-   ],
-   "source": "recipe",
-   "tools": [
-    "Blacksmith Hammer"
-   ],
-   "taught_by": [
-    {
-     "id": 12715,
-     "name": "Plans: Imperial Plate Leggings",
-     "vendors": [],
-     "price": 40000
-    }
-   ]
-  },
-  "2660": {
-   "name": "Rough Sharpening Stone",
-   "item": {
-    "id": 2862,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 2835,
-     "name": "Rough Stone",
-     "count": 1,
-     "price": 5
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "2661": {
-   "name": "Copper Chain Belt",
-   "item": {
-    "id": 2851,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 2840,
-     "name": "Copper Bar",
-     "count": 6,
-     "price": 115
-    }
-   ],
-   "source": "trainer",
-   "tools": [
-    "Blacksmith Hammer"
-   ],
-   "taught_by": []
-  },
-  "2668": {
-   "name": "Rough Bronze Leggings",
-   "item": {
-    "id": 2865,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 2841,
-     "name": "Bronze Bar",
-     "count": 6,
-     "price": 178
+     "price": 87
     }
    ],
    "source": "trainer",
@@ -5068,11 +4946,88 @@
      "id": 2835,
      "name": "Rough Stone",
      "count": 2,
-     "price": 5
+     "price": 6
     }
    ],
    "source": "trainer",
    "tools": [],
+   "taught_by": []
+  },
+  "16730": {
+   "name": "Imperial Plate Leggings",
+   "item": {
+    "id": 12429,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 12359,
+     "name": "Thorium Bar",
+     "count": 44,
+     "price": 2449
+    },
+    {
+     "id": 7910,
+     "name": "Star Ruby",
+     "count": 2,
+     "price": 5399
+    }
+   ],
+   "source": "recipe",
+   "tools": [
+    "Blacksmith Hammer"
+   ],
+   "taught_by": [
+    {
+     "id": 12715,
+     "name": "Plans: Imperial Plate Leggings",
+     "vendors": [],
+     "price": 40000
+    }
+   ]
+  },
+  "10011": {
+   "name": "Blight",
+   "item": {
+    "id": 7959,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 3860,
+     "name": "Mithril Bar",
+     "count": 28,
+     "price": 1109
+    },
+    {
+     "id": 7972,
+     "name": "Ichor of Undeath",
+     "count": 10,
+     "price": 400
+    },
+    {
+     "id": 6037,
+     "name": "Truesilver Bar",
+     "count": 10,
+     "price": 1998
+    },
+    {
+     "id": 7966,
+     "name": "Solid Grinding Stone",
+     "count": 6,
+     "price": null
+    },
+    {
+     "id": 4304,
+     "name": "Thick Leather",
+     "count": 6,
+     "price": 469
+    }
+   ],
+   "source": "trainer",
+   "tools": [
+    "Blacksmith Hammer"
+   ],
    "taught_by": []
   },
   "3324": {
@@ -5086,7 +5041,7 @@
      "id": 2840,
      "name": "Copper Bar",
      "count": 8,
-     "price": 115
+     "price": 100
     },
     {
      "id": 2320,

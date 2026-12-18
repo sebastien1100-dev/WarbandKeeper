@@ -16,7 +16,7 @@
     54
    ],
    "recipe": 3922,
-   "crafts": 46,
+   "crafts": 60,
    "craftAll": true
   },
   {
@@ -54,60 +54,50 @@
   {
    "skill": [
     90,
-    100
+    103
    ],
    "recipe": 3926,
-   "crafts": 11
+   "crafts": 15
   },
   {
    "skill": [
-    100,
-    102
-   ],
-   "recipe": 8334,
-   "crafts": 2
-  },
-  {
-   "skill": [
-    102,
-    105
+    103,
+    106
    ],
    "recipe": 3973,
    "crafts": 3
   },
   {
    "skill": [
-    105,
-    110
+    106,
+    111
    ],
    "recipe": 3938,
-   "crafts": 6,
-   "craftAll": true
+   "crafts": 6
   },
   {
    "skill": [
-    110,
-    113
-   ],
-   "recipe": 3978,
-   "crafts": 3
-  },
-  {
-   "skill": [
-    113,
+    111,
     116
    ],
-   "recipe": 3938,
-   "crafts": 6,
-   "craftAll": true
+   "recipe": 8334,
+   "crafts": 5
   },
   {
    "skill": [
     116,
-    125
+    121
    ],
    "recipe": 3978,
-   "crafts": 9
+   "crafts": 5
+  },
+  {
+   "skill": [
+    121,
+    125
+   ],
+   "recipe": 3934,
+   "crafts": 4
   },
   {
    "skill": [
@@ -145,15 +135,15 @@
   {
    "skill": [
     160,
-    168
+    164
    ],
    "recipe": 3958,
-   "crafts": 11
+   "crafts": 5
   },
   {
    "skill": [
-    168,
-    169
+    164,
+    165
    ],
    "recipe": 12584,
    "crafts": 2,
@@ -161,11 +151,11 @@
   },
   {
    "skill": [
-    169,
+    165,
     170
    ],
-   "recipe": 3958,
-   "crafts": 2
+   "recipe": 3953,
+   "crafts": 10
   },
   {
    "skill": [
@@ -178,25 +168,10 @@
   {
    "skill": [
     175,
-    179
-   ],
-   "recipe": 12586,
-   "crafts": 33,
-   "craftAll": true,
-   "first": [
-    {
-     "recipe": 12585,
-     "crafts": 33
-    }
-   ]
-  },
-  {
-   "skill": [
-    179,
     192
    ],
    "recipe": 12585,
-   "crafts": 67,
+   "crafts": 112,
    "craftAll": true
   },
   {
@@ -239,7 +214,13 @@
     244
    ],
    "recipe": 12754,
-   "crafts": 11
+   "crafts": 11,
+   "first": [
+    {
+     "recipe": 12586,
+     "crafts": 33
+    }
+   ]
   },
   {
    "skill": [
@@ -283,18 +264,26 @@
   {
    "skill": [
     258,
-    262
+    265
    ],
    "recipe": 12621,
-   "crafts": 7
+   "crafts": 13
   },
   {
    "skill": [
-    262,
+    265,
+    266
+   ],
+   "recipe": 12622,
+   "crafts": 1
+  },
+  {
+   "skill": [
+    266,
     290
    ],
    "recipe": 19791,
-   "crafts": 33
+   "crafts": 29
   },
   {
    "skill": [
@@ -2701,6 +2690,15 @@
    "vendors": []
   },
   {
+   "id": 1277782,
+   "out": 266147,
+   "learn": 300,
+   "src": "recipe",
+   "recipe": 266135,
+   "price": null,
+   "vendors": []
+  },
+  {
    "id": 1293849,
    "out": 274387,
    "learn": 300,
@@ -2786,7 +2784,7 @@
      "id": 2842,
      "name": "Silver Bar",
      "count": 1,
-     "price": 920
+     "price": 675
     }
    ],
    "source": "trainer",
@@ -2804,7 +2802,7 @@
      "id": 2840,
      "name": "Copper Bar",
      "count": 6,
-     "price": 115
+     "price": 100
     }
    ],
    "source": "trainer",
@@ -2830,7 +2828,7 @@
      "id": 1206,
      "name": "Moss Agate",
      "count": 1,
-     "price": 699
+     "price": 997
     }
    ],
    "source": "trainer",
@@ -2850,7 +2848,7 @@
      "id": 2841,
      "name": "Bronze Bar",
      "count": 1,
-     "price": 178
+     "price": 193
     },
     {
      "id": 4359,
@@ -2888,7 +2886,7 @@
      "id": 14047,
      "name": "Runecloth",
      "count": 3,
-     "price": 490
+     "price": 499
     }
    ],
    "source": "trainer",
@@ -2906,7 +2904,7 @@
      "id": 3577,
      "name": "Gold Bar",
      "count": 1,
-     "price": 1298
+     "price": 1165
     }
    ],
    "source": "trainer",
@@ -2927,7 +2925,7 @@
      "id": 7912,
      "name": "Solid Stone",
      "count": 2,
-     "price": 140
+     "price": 185
     }
    ],
    "source": "trainer",
@@ -2951,7 +2949,7 @@
      "id": 4306,
      "name": "Silk Cloth",
      "count": 1,
-     "price": 185
+     "price": 200
     }
    ],
    "source": "trainer",
@@ -2969,7 +2967,7 @@
      "id": 3859,
      "name": "Steel Bar",
      "count": 4,
-     "price": 967
+     "price": 875
     }
    ],
    "source": "trainer",
@@ -2989,13 +2987,13 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 1,
-     "price": 1064
+     "price": 1109
     },
     {
      "id": 4338,
      "name": "Mageweave Cloth",
      "count": 1,
-     "price": 533
+     "price": 538
     },
     {
      "id": 10505,
@@ -3022,7 +3020,7 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 1,
-     "price": 1064
+     "price": 1109
     },
     {
      "id": 10505,
@@ -3048,13 +3046,13 @@
      "id": 2841,
      "name": "Bronze Bar",
      "count": 2,
-     "price": 178
+     "price": 193
     },
     {
      "id": 6530,
      "name": "Nightcrawlers",
      "count": 1,
-     "price": 30
+     "price": 25
     },
     {
      "id": 4364,
@@ -3078,7 +3076,7 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 3,
-     "price": 1064
+     "price": 1109
     }
    ],
    "source": "trainer",
@@ -3099,13 +3097,13 @@
      "id": 4304,
      "name": "Thick Leather",
      "count": 6,
-     "price": 508
+     "price": 469
     },
     {
      "id": 7910,
      "name": "Star Ruby",
      "count": 2,
-     "price": 5279
+     "price": 5399
     }
    ],
    "source": "trainer",
@@ -3126,7 +3124,7 @@
      "id": 12365,
      "name": "Dense Stone",
      "count": 2,
-     "price": 600
+     "price": 480
     }
    ],
    "source": "trainer",
@@ -3144,7 +3142,7 @@
      "id": 3860,
      "name": "Mithril Bar",
      "count": 2,
-     "price": 1064
+     "price": 1109
     },
     {
      "id": 10505,
@@ -3170,11 +3168,56 @@
      "id": 2835,
      "name": "Rough Stone",
      "count": 1,
-     "price": 5
+     "price": 6
     }
    ],
    "source": "trainer",
    "tools": [],
+   "taught_by": []
+  },
+  "12622": {
+   "name": "Green Lens",
+   "item": {
+    "id": 10504,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 4304,
+     "name": "Thick Leather",
+     "count": 8,
+     "price": 469
+    },
+    {
+     "id": 1529,
+     "name": "Jade",
+     "count": 3,
+     "price": 1247
+    },
+    {
+     "id": 7909,
+     "name": "Aquamarine",
+     "count": 3,
+     "price": 1399
+    },
+    {
+     "id": 10286,
+     "name": "Heart of the Wild",
+     "count": 2,
+     "price": 400
+    },
+    {
+     "id": 8153,
+     "name": "Wildvine",
+     "count": 2,
+     "price": 212
+    }
+   ],
+   "source": "trainer",
+   "tools": [
+    "Arclight Spanner",
+    "Gyromatic Micro-Adjustor"
+   ],
    "taught_by": []
   },
   "19791": {
@@ -3188,13 +3231,13 @@
      "id": 12359,
      "name": "Thorium Bar",
      "count": 3,
-     "price": 1777
+     "price": 2449
     },
     {
      "id": 14047,
      "name": "Runecloth",
      "count": 1,
-     "price": 490
+     "price": 499
     }
    ],
    "source": "recipe",
@@ -3224,7 +3267,7 @@
      "id": 2840,
      "name": "Copper Bar",
      "count": 1,
-     "price": 115
+     "price": 100
     }
    ],
    "source": "trainer",
@@ -3244,7 +3287,7 @@
      "id": 2840,
      "name": "Copper Bar",
      "count": 1,
-     "price": 115
+     "price": 100
     },
     {
      "id": 4359,
@@ -3262,7 +3305,7 @@
      "id": 2589,
      "name": "Linen Cloth",
      "count": 1,
-     "price": 27
+     "price": 20
     }
    ],
    "source": "trainer",
@@ -3282,7 +3325,7 @@
      "id": 2840,
      "name": "Copper Bar",
      "count": 2,
-     "price": 115
+     "price": 100
     },
     {
      "id": 2880,
@@ -3314,7 +3357,7 @@
      "id": 9061,
      "name": "Goblin Rocket Fuel",
      "count": 1,
-     "price": 1500
+     "price": 1598
     },
     {
      "id": 10507,
@@ -3353,13 +3396,13 @@
      "id": 2840,
      "name": "Copper Bar",
      "count": 1,
-     "price": 115
+     "price": 100
     },
     {
      "id": 2589,
      "name": "Linen Cloth",
      "count": 2,
-     "price": 27
+     "price": 20
     }
    ],
    "source": "trainer",
@@ -3380,7 +3423,7 @@
      "id": 12359,
      "name": "Thorium Bar",
      "count": 6,
-     "price": 1777
+     "price": 2449
     }
    ],
    "source": "recipe",
@@ -3411,11 +3454,37 @@
      "id": 2836,
      "name": "Coarse Stone",
      "count": 1,
-     "price": 85
+     "price": 102
     }
    ],
    "source": "trainer",
    "tools": [],
+   "taught_by": []
+  },
+  "3934": {
+   "name": "Flying Tiger Goggles",
+   "item": {
+    "id": 4368,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 2318,
+     "name": "Light Leather",
+     "count": 6,
+     "price": 33
+    },
+    {
+     "id": 818,
+     "name": "Tigerseye",
+     "count": 2,
+     "price": 245
+    }
+   ],
+   "source": "trainer",
+   "tools": [
+    "Arclight Spanner"
+   ],
    "taught_by": []
   },
   "3938": {
@@ -3429,7 +3498,7 @@
      "id": 2841,
      "name": "Bronze Bar",
      "count": 2,
-     "price": 178
+     "price": 193
     },
     {
      "id": 2880,
@@ -3455,13 +3524,13 @@
      "id": 2841,
      "name": "Bronze Bar",
      "count": 2,
-     "price": 178
+     "price": 193
     },
     {
      "id": 2592,
      "name": "Wool Cloth",
      "count": 1,
-     "price": 134
+     "price": 101
     }
    ],
    "source": "trainer",
@@ -3482,7 +3551,7 @@
      "id": 2838,
      "name": "Heavy Stone",
      "count": 1,
-     "price": 350
+     "price": 410
     }
    ],
    "source": "trainer",
@@ -3500,19 +3569,19 @@
      "id": 2841,
      "name": "Bronze Bar",
      "count": 2,
-     "price": 178
+     "price": 193
     },
     {
      "id": 2319,
      "name": "Medium Leather",
      "count": 1,
-     "price": 100
+     "price": 87
     },
     {
      "id": 2592,
      "name": "Wool Cloth",
      "count": 1,
-     "price": 134
+     "price": 101
     }
    ],
    "source": "trainer",
@@ -3530,7 +3599,7 @@
      "id": 3575,
      "name": "Iron Bar",
      "count": 2,
-     "price": 365
+     "price": 369
     }
    ],
    "source": "trainer",
@@ -3550,7 +3619,7 @@
      "id": 3575,
      "name": "Iron Bar",
      "count": 1,
-     "price": 365
+     "price": 369
     },
     {
      "id": 10558,
@@ -3577,7 +3646,7 @@
      "id": 3575,
      "name": "Iron Bar",
      "count": 3,
-     "price": 365
+     "price": 369
     },
     {
      "id": 4377,

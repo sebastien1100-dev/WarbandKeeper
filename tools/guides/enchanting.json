@@ -26,26 +26,18 @@
   {
    "skill": [
     50,
-    84
+    88
    ],
    "recipe": 14293,
-   "crafts": 36
+   "crafts": 42
   },
   {
    "skill": [
-    84,
-    96
-   ],
-   "recipe": 7426,
-   "crafts": 13
-  },
-  {
-   "skill": [
-    96,
+    88,
     130
    ],
    "recipe": 14807,
-   "crafts": 44
+   "crafts": 52
   },
   {
    "skill": [
@@ -58,58 +50,58 @@
   {
    "skill": [
     131,
-    159
+    151
    ],
    "recipe": 7863,
-   "crafts": 30
+   "crafts": 20
   },
   {
    "skill": [
-    159,
-    160
+    151,
+    152
    ],
    "recipe": 13628,
    "crafts": 1
   },
   {
    "skill": [
+    152,
+    160
+   ],
+   "recipe": 13501,
+   "crafts": 9
+  },
+  {
+   "skill": [
     160,
-    186
+    197
    ],
    "recipe": 13637,
-   "crafts": 27
+   "crafts": 44
   },
   {
    "skill": [
-    186,
-    201
+    197,
+    206
    ],
-   "recipe": 13661,
-   "crafts": 15
+   "recipe": 13663,
+   "crafts": 9
   },
   {
    "skill": [
-    201,
-    202
+    206,
+    207
    ],
    "recipe": 13702,
    "crafts": 1
   },
   {
    "skill": [
-    202,
-    205
-   ],
-   "recipe": 13663,
-   "crafts": 3
-  },
-  {
-   "skill": [
-    205,
+    207,
     210
    ],
    "recipe": 13746,
-   "crafts": 5
+   "crafts": 3
   },
   {
    "skill": [
@@ -122,26 +114,26 @@
   {
    "skill": [
     250,
-    255
-   ],
-   "recipe": 13836,
-   "crafts": 10
-  },
-  {
-   "skill": [
-    255,
     270
    ],
    "recipe": 25127,
-   "crafts": 20
+   "crafts": 25
   },
   {
    "skill": [
     270,
+    276
+   ],
+   "recipe": 13948,
+   "crafts": 7
+  },
+  {
+   "skill": [
+    276,
     300
    ],
    "recipe": 20017,
-   "crafts": 36
+   "crafts": 30
   }
  ],
  "sections": [
@@ -200,7 +192,7 @@
    "rank": "Expert",
    "skill": [
     130,
-    201
+    206
    ],
    "trainers": {
     "alliance": [
@@ -222,7 +214,7 @@
   {
    "rank": "Artisan",
    "skill": [
-    201,
+    206,
     300
    ],
    "trainers": {
@@ -2448,6 +2440,15 @@
    "vendors": []
   },
   {
+   "id": 1277781,
+   "out": 266146,
+   "learn": 300,
+   "src": "recipe",
+   "recipe": 266134,
+   "price": null,
+   "vendors": []
+  },
+  {
    "id": 1306520,
    "out": 279246,
    "learn": 300,
@@ -2511,37 +2512,43 @@
   "Runed Silver Rod": 7795
  },
  "recipes": {
-  "7426": {
-   "name": "Enchant Chest - Minor Absorption",
+  "13948": {
+   "name": "Enchant Gloves - Minor Haste",
    "item": null,
    "reagents": [
     {
-     "id": 10938,
-     "name": "Lesser Magic Essence",
+     "id": 11178,
+     "name": "Large Radiant Shard",
      "count": 1,
-     "price": 208
+     "price": 9695
+    },
+    {
+     "id": 8153,
+     "name": "Wildvine",
+     "count": 1,
+     "price": 212
     }
    ],
    "source": "trainer",
    "tools": [
-    "Runed Copper Rod"
+    "Runed Truesilver Rod"
    ],
    "taught_by": []
   },
-  "13661": {
-   "name": "Enchant Bracer - Strength",
+  "13501": {
+   "name": "Enchant Bracer - Lesser Stamina",
    "item": null,
    "reagents": [
     {
-     "id": 11137,
-     "name": "Vision Dust",
+     "id": 11083,
+     "name": "Soul Dust",
      "count": 1,
-     "price": 805
+     "price": 417
     }
    ],
    "source": "trainer",
    "tools": [
-    "Runed Golden Rod"
+    "Runed Silver Rod"
    ],
    "taught_by": []
   },
@@ -2553,7 +2560,7 @@
      "id": 11137,
      "name": "Vision Dust",
      "count": 1,
-     "price": 805
+     "price": 864
     }
    ],
    "source": "trainer",
@@ -2570,7 +2577,7 @@
      "id": 11083,
      "name": "Soul Dust",
      "count": 1,
-     "price": 639
+     "price": 417
     }
    ],
    "source": "trainer",
@@ -2590,25 +2597,25 @@
      "id": 11144,
      "name": "Truesilver Rod",
      "count": 1,
-     "price": 2900
+     "price": 3700
     },
     {
      "id": 7971,
      "name": "Black Pearl",
      "count": 1,
-     "price": 1099
+     "price": 2295
     },
     {
      "id": 11135,
      "name": "Greater Mystic Essence",
      "count": 1,
-     "price": 2199
+     "price": 2163
     },
     {
      "id": 11137,
      "name": "Vision Dust",
      "count": 1,
-     "price": 805
+     "price": 864
     }
    ],
    "source": "trainer",
@@ -2626,19 +2633,19 @@
      "id": 11176,
      "name": "Dream Dust",
      "count": 1,
-     "price": 1969
+     "price": 2169
     },
     {
      "id": 8831,
      "name": "Purple Lotus",
      "count": 1,
-     "price": 1949
+     "price": 757
     },
     {
      "id": 8925,
      "name": "Crystal Vial",
      "count": 1,
-     "price": 469
+     "price": 455
     }
    ],
    "source": "recipe",
@@ -2664,7 +2671,7 @@
      "id": 10940,
      "name": "Strange Dust",
      "count": 4,
-     "price": 137
+     "price": 96
     }
    ],
    "source": "trainer",
@@ -2680,23 +2687,6 @@
     }
    ]
   },
-  "13836": {
-   "name": "Enchant Boots - Stamina",
-   "item": null,
-   "reagents": [
-    {
-     "id": 11137,
-     "name": "Vision Dust",
-     "count": 2,
-     "price": 805
-    }
-   ],
-   "source": "trainer",
-   "tools": [
-    "Runed Truesilver Rod"
-   ],
-   "taught_by": []
-  },
   "20017": {
    "name": "Enchant Shield - Greater Stamina",
    "item": null,
@@ -2705,7 +2695,7 @@
      "id": 11176,
      "name": "Dream Dust",
      "count": 6,
-     "price": 1969
+     "price": 2169
     }
    ],
    "source": "recipe",
@@ -2732,7 +2722,7 @@
      "id": 11137,
      "name": "Vision Dust",
      "count": 1,
-     "price": 805
+     "price": 864
     }
    ],
    "source": "trainer",
@@ -2752,25 +2742,25 @@
      "id": 6338,
      "name": "Silver Rod",
      "count": 1,
-     "price": 1400
+     "price": 950
     },
     {
      "id": 10940,
      "name": "Strange Dust",
      "count": 3,
-     "price": 137
+     "price": 96
     },
     {
      "id": 10938,
      "name": "Lesser Magic Essence",
      "count": 4,
-     "price": 208
+     "price": 161
     },
     {
      "id": 1210,
      "name": "Shadowgem",
      "count": 1,
-     "price": 300
+     "price": 322
     }
    ],
    "source": "trainer",
@@ -2794,7 +2784,7 @@
      "id": 10938,
      "name": "Lesser Magic Essence",
      "count": 1,
-     "price": 208
+     "price": 161
     }
    ],
    "source": "trainer",
@@ -2820,7 +2810,7 @@
      "id": 10938,
      "name": "Lesser Magic Essence",
      "count": 2,
-     "price": 208
+     "price": 161
     }
    ],
    "source": "trainer",
@@ -2857,25 +2847,25 @@
      "id": 11128,
      "name": "Golden Rod",
      "count": 1,
-     "price": 2289
+     "price": 2694
     },
     {
      "id": 5500,
      "name": "Iridescent Pearl",
      "count": 1,
-     "price": 899
+     "price": 1198
     },
     {
      "id": 11082,
      "name": "Greater Astral Essence",
      "count": 1,
-     "price": 1994
+     "price": 2269
     },
     {
      "id": 11083,
      "name": "Soul Dust",
      "count": 1,
-     "price": 639
+     "price": 417
     }
    ],
    "source": "trainer",
@@ -2893,7 +2883,7 @@
      "id": 6217,
      "name": "Copper Rod",
      "count": 1,
-     "price": 30
+     "price": 43
     },
     {
      "id": 247786,
@@ -2914,7 +2904,7 @@
      "id": 11134,
      "name": "Lesser Mystic Essence",
      "count": 1,
-     "price": 820
+     "price": 819
     }
    ],
    "source": "trainer",

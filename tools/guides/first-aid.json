@@ -522,7 +522,7 @@
      "id": 14047,
      "name": "Runecloth",
      "count": 1,
-     "price": 490
+     "price": 499
     }
    ],
    "source": "trainer",
@@ -540,7 +540,7 @@
      "id": 14047,
      "name": "Runecloth",
      "count": 2,
-     "price": 490
+     "price": 499
     }
    ],
    "source": "trainer",
@@ -558,7 +558,7 @@
      "id": 2589,
      "name": "Linen Cloth",
      "count": 1,
-     "price": 27
+     "price": 20
     }
    ],
    "source": "trainer",
@@ -576,7 +576,7 @@
      "id": 2589,
      "name": "Linen Cloth",
      "count": 2,
-     "price": 27
+     "price": 20
     }
    ],
    "source": "trainer",
@@ -594,7 +594,7 @@
      "id": 4338,
      "name": "Mageweave Cloth",
      "count": 1,
-     "price": 533
+     "price": 538
     }
    ],
    "source": "recipe",
@@ -622,7 +622,7 @@
      "id": 3174,
      "name": "Spider Ichor",
      "count": 1,
-     "price": 23
+     "price": 20
     },
     {
      "id": 2678,
@@ -664,7 +664,7 @@
      "id": 2450,
      "name": "Briarthorn",
      "count": 1,
-     "price": 133
+     "price": 116
     }
    ],
    "source": "trainer",
@@ -694,7 +694,7 @@
      "id": 2453,
      "name": "Bruiseweed",
      "count": 1,
-     "price": 90
+     "price": 96
     }
    ],
    "source": "trainer",
@@ -712,7 +712,7 @@
      "id": 4338,
      "name": "Mageweave Cloth",
      "count": 2,
-     "price": 533
+     "price": 538
     }
    ],
    "source": "trainer",
@@ -730,7 +730,7 @@
      "id": 4306,
      "name": "Silk Cloth",
      "count": 1,
-     "price": 185
+     "price": 200
     }
    ],
    "source": "trainer",
@@ -748,7 +748,7 @@
      "id": 4306,
      "name": "Silk Cloth",
      "count": 2,
-     "price": 185
+     "price": 200
     }
    ],
    "source": "recipe",
