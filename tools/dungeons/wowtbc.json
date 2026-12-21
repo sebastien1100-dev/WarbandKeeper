@@ -43,6 +43,13 @@
 }
 ],
 "items": {
+"14263": {
+"drop": null,
+"found": true,
+"ilvl": 48,
+"q": 2,
+"req": 43
+},
 "276732": {
 "drop": null,
 "found": true,
@@ -234,7 +241,8 @@
 287023,
 287018,
 287022,
-287024
+287024,
+14263
 ]
 },
 "barrow-deeps": {
@@ -357,6 +365,7 @@
 278979,
 278980,
 278981,
+278987,
 279037,
 279038,
 279039,
@@ -385,6 +394,7 @@
 278973,
 278986,
 278988,
+278989,
 278990,
 280573,
 278678,
@@ -1068,7 +1078,21 @@
 "q": 4,
 "req": 60
 },
+"278987": {
+"drop": null,
+"found": true,
+"ilvl": 72,
+"q": 4,
+"req": 60
+},
 "278988": {
+"drop": null,
+"found": true,
+"ilvl": 72,
+"q": 4,
+"req": 60
+},
+"278989": {
 "drop": null,
 "found": true,
 "ilvl": 72,
@@ -1604,13 +1628,6 @@
 280070
 ],
 "name": "Elder Shaman Bloodmane"
-},
-{
-"items": [
-287034,
-287036
-],
-"name": "Trash drop"
 }
 ],
 "items": {
@@ -1908,8 +1925,10 @@
 ],
 "name": "Blackmaw Hold",
 "trash": [
+287034,
 287030,
 287035,
+287036,
 287028,
 287031,
 287033,
@@ -4866,12 +4885,75 @@
 "q": 3,
 "req": 28
 },
+"286987": {
+"drop": null,
+"found": true,
+"ilvl": 33,
+"q": 3,
+"req": 28
+},
+"286988": {
+"drop": null,
+"found": true,
+"ilvl": 34,
+"q": 3,
+"req": 29
+},
+"286989": {
+"drop": null,
+"found": true,
+"ilvl": 33,
+"q": 3,
+"req": 28
+},
+"286990": {
+"drop": null,
+"found": true,
+"ilvl": 33,
+"q": 3,
+"req": 28
+},
+"286991": {
+"drop": null,
+"found": true,
+"ilvl": 32,
+"q": 3,
+"req": 27
+},
 "286992": {
 "drop": null,
 "found": true,
 "ilvl": 33,
 "q": 3,
 "req": 28
+},
+"286993": {
+"drop": null,
+"found": true,
+"ilvl": 32,
+"q": 3,
+"req": 27
+},
+"286994": {
+"drop": null,
+"found": true,
+"ilvl": 33,
+"q": 3,
+"req": 28
+},
+"286995": {
+"drop": null,
+"found": true,
+"ilvl": 33,
+"q": 3,
+"req": 28
+},
+"286996": {
+"drop": null,
+"found": true,
+"ilvl": 34,
+"q": 3,
+"req": 29
 }
 },
 "levels": [
@@ -4880,7 +4962,16 @@
 ],
 "name": "City of Dalaran",
 "trash": [
-286992
+286988,
+286996,
+286987,
+286989,
+286990,
+286992,
+286994,
+286995,
+286991,
+286993
 ]
 },
 "dire-maul-east": {
@@ -6484,6 +6575,13 @@
 }
 ],
 "items": {
+"13131": {
+"drop": null,
+"found": true,
+"ilvl": 29,
+"q": 3,
+"req": 24
+},
 "2084": {
 "drop": null,
 "found": true,
@@ -6553,6 +6651,48 @@
 "ilvl": 33,
 "q": 3,
 "req": 28
+},
+"286982": {
+"drop": null,
+"found": true,
+"ilvl": 32,
+"q": 3,
+"req": 27
+},
+"286983": {
+"drop": null,
+"found": true,
+"ilvl": 33,
+"q": 3,
+"req": 28
+},
+"286984": {
+"drop": null,
+"found": true,
+"ilvl": 33,
+"q": 3,
+"req": 28
+},
+"286985": {
+"drop": null,
+"found": true,
+"ilvl": 31,
+"q": 3,
+"req": 26
+},
+"286986": {
+"drop": null,
+"found": true,
+"ilvl": 31,
+"q": 3,
+"req": 26
+},
+"287068": {
+"drop": null,
+"found": true,
+"ilvl": 33,
+"q": 3,
+"req": 28
 }
 },
 "levels": [
@@ -6561,7 +6701,14 @@
 ],
 "name": "Excavation Site: Wetlands",
 "trash": [
-2084
+286983,
+286984,
+287068,
+286982,
+286985,
+286986,
+2084,
+13131
 ]
 },
 "gnomeregan": {
@@ -7288,7 +7435,6 @@
 278390,
 278393,
 278410,
-278411,
 278412,
 278451,
 279040,
@@ -7304,6 +7450,7 @@
 278392,
 278407,
 278409,
+278411,
 278443,
 278446,
 278447,
@@ -7355,6 +7502,7 @@
 278441,
 278444,
 278448,
+278452,
 278464,
 278473,
 278475,
@@ -7365,12 +7513,6 @@
 266151
 ],
 "name": "Nythus the Dreambound"
-},
-{
-"items": [
-278452
-],
-"name": "Unknown"
 }
 ],
 "items": {
@@ -9192,6 +9334,20 @@
 "q": 3,
 "req": 42
 },
+"279857": {
+"drop": null,
+"found": true,
+"ilvl": 43,
+"q": 3,
+"req": 38
+},
+"279863": {
+"drop": null,
+"found": true,
+"ilvl": 43,
+"q": 3,
+"req": 38
+},
 "286428": {
 "drop": null,
 "found": true,
@@ -9213,6 +9369,27 @@
 "q": 3,
 "req": 40
 },
+"287007": {
+"drop": null,
+"found": true,
+"ilvl": 44,
+"q": 3,
+"req": 39
+},
+"287008": {
+"drop": null,
+"found": true,
+"ilvl": 45,
+"q": 3,
+"req": 40
+},
+"287009": {
+"drop": null,
+"found": true,
+"ilvl": 44,
+"q": 3,
+"req": 39
+},
 "287010": {
 "drop": null,
 "found": true,
@@ -9220,12 +9397,47 @@
 "q": 3,
 "req": 39
 },
+"287011": {
+"drop": null,
+"found": true,
+"ilvl": 45,
+"q": 3,
+"req": 40
+},
+"287012": {
+"drop": null,
+"found": true,
+"ilvl": 45,
+"q": 3,
+"req": 40
+},
 "287013": {
 "drop": null,
 "found": true,
 "ilvl": 46,
 "q": 3,
 "req": 41
+},
+"287014": {
+"drop": null,
+"found": true,
+"ilvl": 46,
+"q": 3,
+"req": 41
+},
+"287015": {
+"drop": null,
+"found": true,
+"ilvl": 47,
+"q": 3,
+"req": 42
+},
+"287016": {
+"drop": null,
+"found": true,
+"ilvl": 45,
+"q": 3,
+"req": 40
 }
 },
 "levels": [
@@ -9235,7 +9447,17 @@
 "name": "Krol'dok Stronghold",
 "trash": [
 287013,
-287010
+287015,
+287014,
+287008,
+287011,
+287012,
+287016,
+287007,
+287009,
+287010,
+279857,
+279863
 ]
 },
 "maraudon": {
@@ -15763,6 +15985,20 @@
 "q": 3,
 "req": 35
 },
+"286650": {
+"drop": null,
+"found": true,
+"ilvl": 40,
+"q": 3,
+"req": 35
+},
+"286651": {
+"drop": null,
+"found": true,
+"ilvl": 40,
+"q": 3,
+"req": 35
+},
 "286658": {
 "drop": null,
 "found": true,
@@ -15777,7 +16013,70 @@
 "q": 3,
 "req": 35
 },
+"286997": {
+"drop": null,
+"found": true,
+"ilvl": 40,
+"q": 3,
+"req": 35
+},
+"286998": {
+"drop": null,
+"found": true,
+"ilvl": 39,
+"q": 3,
+"req": 34
+},
+"286999": {
+"drop": null,
+"found": true,
+"ilvl": 40,
+"q": 3,
+"req": 35
+},
+"287000": {
+"drop": null,
+"found": true,
+"ilvl": 39,
+"q": 3,
+"req": 34
+},
+"287001": {
+"drop": null,
+"found": true,
+"ilvl": 41,
+"q": 3,
+"req": 36
+},
 "287002": {
+"drop": null,
+"found": true,
+"ilvl": 40,
+"q": 3,
+"req": 35
+},
+"287003": {
+"drop": null,
+"found": true,
+"ilvl": 39,
+"q": 3,
+"req": 34
+},
+"287004": {
+"drop": null,
+"found": true,
+"ilvl": 40,
+"q": 3,
+"req": 35
+},
+"287005": {
+"drop": null,
+"found": true,
+"ilvl": 42,
+"q": 3,
+"req": 37
+},
+"287006": {
 "drop": null,
 "found": true,
 "ilvl": 40,
@@ -15791,7 +16090,18 @@
 ],
 "name": "The Drowned City",
 "trash": [
-287002
+287005,
+287001,
+286650,
+286651,
+286997,
+286999,
+287002,
+287004,
+287006,
+286998,
+287000,
+287003
 ]
 },
 "the-stockade": {

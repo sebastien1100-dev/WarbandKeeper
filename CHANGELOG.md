@@ -54,6 +54,13 @@ _Prévu, pas encore commencé._
 - **Rares signalés à la guilde** (basse) — Un rare mort, et sur quelle couche, prévient les membres qui ont l'addon.
 - **« Qui peut fabriquer… ? » en guilde** (basse) — La recherche de recette étendue aux membres de la guilde qui ont l'addon.
 
+## v1.128.400 — 21/12/2026
+
+_Un /reload suffit._
+
+### Modifications
+- Données mises à jour depuis QuestieDB, Everloot, wago.tools, wowtbc.gg, What's Training et opendata : 2 boss en moins, 2 boss du nouveau contenu désormais reconnus d'office.
+
 ## v1.128.399 — 20/12/2026
 
 _Un /reload suffit._
