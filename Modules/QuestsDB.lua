@@ -2605,7 +2605,7 @@ WK.QuestsDB = {
 {1023,"Raene's Cleansing","Le nettoyage selon Raene",21,18,1,nil,nil,nil,20.3,42.3,3891,1250,{991}},
 {1024,"Raene's Cleansing","Le nettoyage selon Raene",21,18,1,nil,nil,nil,36.6,49.6,3691,830,{1023},nil,1026,nil,nil,{1026}},
 {1070,"On Guard in Stonetalon","De garde dans les Serres-Rocheuses",21,17,1,nil,nil,nil,34.9,49.8,4079,830,nil,nil,1085,nil,nil,{1085}},
-{1085,"On Guard in Stonetalon","De garde dans les Serres-Rocheuses",21,17,1,nil,nil,nil,59.9,66.8,4080,165,nil,nil,1071,1442,nil,{1071},nil,nil,{1070}},
+{1085,"On Guard in Stonetalon","De garde dans les Serres-Rocheuses",21,17,1,nil,nil,nil,59.9,66.8,4080,165,{1070},nil,1071,1442,nil,{1071}},
 {1134,"Pridewings of Stonetalon","Les Ailes-fières des Serres-Rocheuses",21,18,1,nil,nil,nil,34.7,48.8,3845,1650,{1008}},
 {1033,"Elune's Tear","Larme d'Elune",22,20,1,nil,nil,nil,37.4,51.8,3894,1750,{1020}},
 {6562,"Trouble in the Deeps","Problèmes dans les profondeurs",22,17,2,nil,"d",nil,47.4,64.2,11862,435,nil,nil,6563,1442,nil,{6563}},
@@ -4171,7 +4171,7 @@ WK.QuestsDB = {
 },
 [1455] = {
 {8744,"A Carefully Wrapped Present","Un cadeau soigneusement emballé",1,1,nil,nil,nil,nil,33.9,65.7,-180743},
-{8767,"A Gently Shaken Gift","Un cadeau secoué doucement",1,1,nil,13,"c",nil,33.5,65.6,-180746},
+{8767,"A Gently Shaken Gift","Un cadeau secoué doucement",1,1,nil,nil,nil,nil,33.5,65.6,-180746},
 {8788,"A Gently Shaken Gift","Un cadeau secoué doucement",1,1,nil,1490,"c",nil,33.5,65.6,-180746},
 {97263,"Your Package Has Arrived","Votre paquet est arrivé",2,1,1,nil,nil,nil,71.9,47.2,-660964,45},
 {96243,"Call of Earth","L’appel de la terre",4,4,1,64,"c",nil,46.2,13,258098,180,nil,nil,nil,nil,nil,{94373},nil,nil,nil,4},
@@ -5145,6 +5145,7 @@ WK.QuestsDB = {
 },
 }
 WK.QuestsOther = {
+{99145,"A Winter Veil Gift",nil,1,1},
 {96605,"The Great Outdoors","Les grands espaces sauvages",6,4,2,nil,nil,nil,nil,nil,nil,405,nil,nil,nil,nil,nil,{95998,96101,96604,96606,96607,96608}},
 {96630,"The Adventurer","L’aventurière",6,4,1,nil,nil,nil,nil,nil,nil,405,{921},nil,96606,nil,nil,{96606,96627,96628,96638,96652,96656,96659}},
 {96661,"Camping 101: Cooking","Introduction au camping : la cuisine",6,4,2,nil,nil,nil,nil,nil,nil,270,{95998,96101,96604,96605,96606,96607,96608},nil,nil,nil,nil,{96626,96629,96634,96646,96655,96658}},
