@@ -7,7 +7,7 @@
     45
    ],
    "recipe": 2963,
-   "crafts": 136,
+   "crafts": 126,
    "craftAll": true
   },
   {
@@ -24,49 +24,49 @@
     82
    ],
    "recipe": 2964,
-   "crafts": 98,
+   "crafts": 69,
    "craftAll": true
   },
   {
    "skill": [
     82,
-    98
+    97
    ],
    "recipe": 3845,
-   "crafts": 25
-  },
-  {
-   "skill": [
-    98,
-    100
-   ],
-   "recipe": 3848,
-   "crafts": 2
-  },
-  {
-   "skill": [
-    100,
-    119
-   ],
-   "recipe": 3839,
-   "crafts": 177,
-   "craftAll": true
-  },
-  {
-   "skill": [
-    119,
-    137
-   ],
-   "recipe": 3852,
    "crafts": 23
   },
   {
    "skill": [
-    137,
+    97,
+    100
+   ],
+   "recipe": 3848,
+   "crafts": 3
+  },
+  {
+   "skill": [
+    100,
+    120
+   ],
+   "recipe": 3839,
+   "crafts": 211,
+   "craftAll": true
+  },
+  {
+   "skill": [
+    120,
+    133
+   ],
+   "recipe": 3852,
+   "crafts": 15
+  },
+  {
+   "skill": [
+    133,
     140
    ],
    "recipe": 3813,
-   "crafts": 3
+   "crafts": 7
   },
   {
    "skill": [
@@ -74,48 +74,48 @@
     149
    ],
    "recipe": 3865,
-   "crafts": 41,
+   "crafts": 37,
    "craftAll": true
   },
   {
    "skill": [
     149,
-    158
+    160
    ],
-   "recipe": 8766,
-   "crafts": 9
+   "recipe": 8772,
+   "crafts": 11
   },
   {
    "skill": [
-    158,
-    163
+    160,
+    190
    ],
-   "recipe": 3861,
+   "recipe": 8799,
+   "crafts": 35
+  },
+  {
+   "skill": [
+    190,
+    191
+   ],
+   "recipe": 8804,
+   "crafts": 1
+  },
+  {
+   "skill": [
+    191,
+    196
+   ],
+   "recipe": 12053,
    "crafts": 5
   },
   {
    "skill": [
-    163,
-    188
-   ],
-   "recipe": 8799,
-   "crafts": 28
-  },
-  {
-   "skill": [
-    188,
-    200
-   ],
-   "recipe": 12053,
-   "crafts": 13
-  },
-  {
-   "skill": [
-    200,
+    196,
     205
    ],
    "recipe": 12072,
-   "crafts": 5
+   "crafts": 9
   },
   {
    "skill": [
@@ -123,24 +123,24 @@
     215
    ],
    "recipe": 18401,
-   "crafts": 671,
+   "crafts": 670,
    "craftAll": true
   },
   {
    "skill": [
     215,
-    236
+    234
    ],
    "recipe": 18402,
-   "crafts": 25
+   "crafts": 22
   },
   {
    "skill": [
-    236,
+    234,
     260
    ],
-   "recipe": 18417,
-   "crafts": 32
+   "recipe": 18420,
+   "crafts": 34
   },
   {
    "skill": [
@@ -164,7 +164,7 @@
    "rank": "Journeyman",
    "skill": [
     55,
-    137
+    133
    ],
    "trainers": {
     "alliance": [
@@ -206,8 +206,8 @@
   {
    "rank": "Expert",
    "skill": [
-    137,
-    200
+    133,
+    205
    ],
    "trainers": {
     "alliance": [
@@ -229,7 +229,7 @@
   {
    "rank": "Artisan",
    "skill": [
-    200,
+    205,
     300
    ],
    "trainers": {
@@ -402,7 +402,7 @@
    "learn": 25,
    "src": "recipe",
    "recipe": 2598,
-   "price": null,
+   "price": 50,
    "vendors": []
   },
   {
@@ -492,7 +492,7 @@
    "learn": 35,
    "src": "recipe",
    "recipe": 6271,
-   "price": null,
+   "price": 199,
    "vendors": []
   },
   {
@@ -859,7 +859,7 @@
    "learn": 70,
    "src": "recipe",
    "recipe": 10316,
-   "price": null,
+   "price": 679,
    "vendors": []
   },
   {
@@ -923,7 +923,7 @@
    "learn": 75,
    "src": "recipe",
    "recipe": 4345,
-   "price": null,
+   "price": 199,
    "vendors": []
   },
   {
@@ -955,7 +955,7 @@
    "learn": 75,
    "src": "recipe",
    "recipe": 253902,
-   "price": null,
+   "price": 1400,
    "vendors": []
   },
   {
@@ -964,7 +964,7 @@
    "learn": 75,
    "src": "recipe",
    "recipe": 253904,
-   "price": null,
+   "price": 1499,
    "vendors": []
   },
   {
@@ -973,7 +973,7 @@
    "learn": 75,
    "src": "recipe",
    "recipe": 253906,
-   "price": null,
+   "price": 768,
    "vendors": []
   },
   {
@@ -982,7 +982,7 @@
    "learn": 75,
    "src": "recipe",
    "recipe": 253908,
-   "price": null,
+   "price": 2700,
    "vendors": []
   },
   {
@@ -991,7 +991,7 @@
    "learn": 75,
    "src": "recipe",
    "recipe": 253910,
-   "price": null,
+   "price": 1099,
    "vendors": []
   },
   {
@@ -1000,7 +1000,7 @@
    "learn": 75,
    "src": "recipe",
    "recipe": 253912,
-   "price": null,
+   "price": 700,
    "vendors": []
   },
   {
@@ -1081,7 +1081,7 @@
    "learn": 80,
    "src": "recipe",
    "recipe": 2601,
-   "price": null,
+   "price": 380,
    "vendors": []
   },
   {
@@ -1099,7 +1099,7 @@
    "learn": 80,
    "src": "recipe",
    "recipe": 4346,
-   "price": null,
+   "price": 314,
    "vendors": []
   },
   {
@@ -1252,7 +1252,7 @@
    "learn": 95,
    "src": "recipe",
    "recipe": 4347,
-   "price": null,
+   "price": 699,
    "vendors": []
   },
   {
@@ -1261,7 +1261,7 @@
    "learn": 95,
    "src": "recipe",
    "recipe": 6390,
-   "price": null,
+   "price": 384,
    "vendors": []
   },
   {
@@ -1270,7 +1270,7 @@
    "learn": 95,
    "src": "recipe",
    "recipe": 6391,
-   "price": null,
+   "price": 594,
    "vendors": []
   },
   {
@@ -1288,7 +1288,7 @@
    "learn": 100,
    "src": "recipe",
    "recipe": 4349,
-   "price": null,
+   "price": 300,
    "vendors": []
   },
   {
@@ -1306,7 +1306,7 @@
    "learn": 100,
    "src": "recipe",
    "recipe": 4348,
-   "price": null,
+   "price": 200,
    "vendors": []
   },
   {
@@ -1315,7 +1315,7 @@
    "learn": 100,
    "src": "recipe",
    "recipe": 253938,
-   "price": null,
+   "price": 877,
    "vendors": []
   },
   {
@@ -1333,7 +1333,7 @@
    "learn": 100,
    "src": "recipe",
    "recipe": 253942,
-   "price": null,
+   "price": 398,
    "vendors": []
   },
   {
@@ -1351,7 +1351,7 @@
    "learn": 100,
    "src": "recipe",
    "recipe": 253946,
-   "price": null,
+   "price": 700,
    "vendors": []
   },
   {
@@ -1360,7 +1360,7 @@
    "learn": 100,
    "src": "recipe",
    "recipe": 253948,
-   "price": null,
+   "price": 646,
    "vendors": []
   },
   {
@@ -1542,7 +1542,7 @@
    "learn": 115,
    "src": "recipe",
    "recipe": 4350,
-   "price": null,
+   "price": 855,
    "vendors": []
   },
   {
@@ -1602,7 +1602,7 @@
    "learn": 120,
    "src": "recipe",
    "recipe": 7092,
-   "price": null,
+   "price": 500,
    "vendors": []
   },
   {
@@ -1656,7 +1656,7 @@
    "learn": 125,
    "src": "recipe",
    "recipe": 7091,
-   "price": null,
+   "price": 700,
    "vendors": []
   },
   {
@@ -1701,7 +1701,7 @@
    "learn": 125,
    "src": "recipe",
    "recipe": 253978,
-   "price": null,
+   "price": 485,
    "vendors": []
   },
   {
@@ -1719,7 +1719,7 @@
    "learn": 125,
    "src": "recipe",
    "recipe": 253982,
-   "price": null,
+   "price": 1194,
    "vendors": []
   },
   {
@@ -1728,7 +1728,7 @@
    "learn": 125,
    "src": "recipe",
    "recipe": 253984,
-   "price": null,
+   "price": 499,
    "vendors": []
   },
   {
@@ -1838,7 +1838,7 @@
    "learn": 135,
    "src": "recipe",
    "recipe": 4351,
-   "price": null,
+   "price": 20098,
    "vendors": []
   },
   {
@@ -1986,7 +1986,7 @@
    "learn": 145,
    "src": "recipe",
    "recipe": 4353,
-   "price": null,
+   "price": 839,
    "vendors": []
   },
   {
@@ -2157,7 +2157,7 @@
    "learn": 155,
    "src": "recipe",
    "recipe": 7084,
-   "price": null,
+   "price": 597,
    "vendors": []
   },
   {
@@ -2166,7 +2166,7 @@
    "learn": 155,
    "src": "recipe",
    "recipe": 7085,
-   "price": null,
+   "price": 1199,
    "vendors": []
   },
   {
@@ -2175,7 +2175,7 @@
    "learn": 155,
    "src": "recipe",
    "recipe": 17724,
-   "price": null,
+   "price": 900,
    "vendors": []
   },
   {
@@ -2184,7 +2184,7 @@
    "learn": 160,
    "src": "recipe",
    "recipe": 7086,
-   "price": null,
+   "price": 792,
    "vendors": []
   },
   {
@@ -2202,7 +2202,7 @@
    "learn": 160,
    "src": "recipe",
    "recipe": 254018,
-   "price": null,
+   "price": 448,
    "vendors": []
   },
   {
@@ -2243,7 +2243,7 @@
    "learn": 165,
    "src": "recipe",
    "recipe": 254020,
-   "price": null,
+   "price": 10000,
    "vendors": []
   },
   {
@@ -2449,7 +2449,7 @@
    "learn": 180,
    "src": "recipe",
    "recipe": 10300,
-   "price": null,
+   "price": 1900,
    "vendors": []
   },
   {
@@ -2467,7 +2467,7 @@
    "learn": 180,
    "src": "recipe",
    "recipe": 10302,
-   "price": null,
+   "price": 1700,
    "vendors": []
   },
   {
@@ -2526,7 +2526,7 @@
    "learn": 190,
    "src": "recipe",
    "recipe": 10312,
-   "price": null,
+   "price": 1699,
    "vendors": []
   },
   {
@@ -2660,7 +2660,7 @@
    "learn": 190,
    "src": "recipe",
    "recipe": 254040,
-   "price": null,
+   "price": 1998,
    "vendors": []
   },
   {
@@ -2669,7 +2669,7 @@
    "learn": 190,
    "src": "recipe",
    "recipe": 254042,
-   "price": null,
+   "price": 1588,
    "vendors": []
   },
   {
@@ -2678,7 +2678,7 @@
    "learn": 190,
    "src": "recipe",
    "recipe": 254044,
-   "price": null,
+   "price": 2020,
    "vendors": []
   },
   {
@@ -2696,7 +2696,7 @@
    "learn": 190,
    "src": "recipe",
    "recipe": 254048,
-   "price": null,
+   "price": 1550,
    "vendors": []
   },
   {
@@ -2723,7 +2723,7 @@
    "learn": 195,
    "src": "recipe",
    "recipe": 10315,
-   "price": null,
+   "price": 1975,
    "vendors": []
   },
   {
@@ -2854,7 +2854,7 @@
    "learn": 200,
    "src": "recipe",
    "recipe": 10320,
-   "price": null,
+   "price": 2398,
    "vendors": []
   },
   {
@@ -2884,7 +2884,7 @@
    "learn": 200,
    "src": "recipe",
    "recipe": 254685,
-   "price": null,
+   "price": 2288,
    "vendors": []
   },
   {
@@ -2902,7 +2902,7 @@
    "learn": 205,
    "src": "recipe",
    "recipe": 254686,
-   "price": null,
+   "price": 3300,
    "vendors": []
   },
   {
@@ -3028,7 +3028,7 @@
    "learn": 210,
    "src": "recipe",
    "recipe": 14466,
-   "price": null,
+   "price": 3250,
    "vendors": []
   },
   {
@@ -3037,7 +3037,7 @@
    "learn": 210,
    "src": "recipe",
    "recipe": 14467,
-   "price": null,
+   "price": 3729,
    "vendors": []
   },
   {
@@ -3068,7 +3068,7 @@
    "learn": 215,
    "src": "recipe",
    "recipe": 14470,
-   "price": null,
+   "price": 8076,
    "vendors": []
   },
   {
@@ -3077,7 +3077,7 @@
    "learn": 215,
    "src": "recipe",
    "recipe": 14471,
-   "price": null,
+   "price": 4499,
    "vendors": []
   },
   {
@@ -3116,7 +3116,7 @@
    "learn": 215,
    "src": "recipe",
    "recipe": 254076,
-   "price": null,
+   "price": 9900,
    "vendors": []
   },
   {
@@ -3125,7 +3125,7 @@
    "learn": 215,
    "src": "recipe",
    "recipe": 254078,
-   "price": null,
+   "price": 9899,
    "vendors": []
   },
   {
@@ -3265,7 +3265,7 @@
    "learn": 225,
    "src": "recipe",
    "recipe": 14479,
-   "price": null,
+   "price": 4399,
    "vendors": []
   },
   {
@@ -3323,7 +3323,7 @@
    "learn": 230,
    "src": "recipe",
    "recipe": 14484,
-   "price": null,
+   "price": 20000,
    "vendors": []
   },
   {
@@ -3394,7 +3394,7 @@
    "learn": 235,
    "src": "recipe",
    "recipe": 14489,
-   "price": null,
+   "price": 10000,
    "vendors": []
   },
   {
@@ -3412,7 +3412,7 @@
    "learn": 235,
    "src": "recipe",
    "recipe": 254096,
-   "price": null,
+   "price": 4000,
    "vendors": []
   },
   {
@@ -3421,7 +3421,7 @@
    "learn": 235,
    "src": "recipe",
    "recipe": 254098,
-   "price": null,
+   "price": 3998,
    "vendors": []
   },
   {
@@ -3430,7 +3430,7 @@
    "learn": 235,
    "src": "recipe",
    "recipe": 254100,
-   "price": null,
+   "price": 3997,
    "vendors": []
   },
   {
@@ -3439,7 +3439,7 @@
    "learn": 235,
    "src": "recipe",
    "recipe": 254102,
-   "price": null,
+   "price": 4000,
    "vendors": []
   },
   {
@@ -3448,7 +3448,7 @@
    "learn": 235,
    "src": "recipe",
    "recipe": 254104,
-   "price": null,
+   "price": 4245,
    "vendors": []
   },
   {
@@ -3457,7 +3457,7 @@
    "learn": 235,
    "src": "recipe",
    "recipe": 254106,
-   "price": null,
+   "price": 3997,
    "vendors": []
   },
   {
@@ -3538,7 +3538,7 @@
    "learn": 240,
    "src": "recipe",
    "recipe": 14492,
-   "price": null,
+   "price": 5700,
    "vendors": []
   },
   {
@@ -3547,7 +3547,7 @@
    "learn": 240,
    "src": "recipe",
    "recipe": 14491,
-   "price": null,
+   "price": 6300,
    "vendors": []
   },
   {
@@ -3556,7 +3556,7 @@
    "learn": 240,
    "src": "recipe",
    "recipe": 254120,
-   "price": null,
+   "price": 8000,
    "vendors": []
   },
   {
@@ -3574,7 +3574,7 @@
    "learn": 245,
    "src": "recipe",
    "recipe": 14494,
-   "price": null,
+   "price": 5890,
    "vendors": []
   },
   {
@@ -3601,7 +3601,7 @@
    "learn": 245,
    "src": "recipe",
    "recipe": 14496,
-   "price": null,
+   "price": 7065,
    "vendors": []
   },
   {
@@ -3619,7 +3619,7 @@
    "learn": 245,
    "src": "recipe",
    "recipe": 254126,
-   "price": null,
+   "price": 6994,
    "vendors": []
   },
   {
@@ -3628,7 +3628,7 @@
    "learn": 250,
    "src": "recipe",
    "recipe": 14498,
-   "price": null,
+   "price": 49978,
    "vendors": []
   },
   {
@@ -3675,7 +3675,7 @@
    "learn": 250,
    "src": "recipe",
    "recipe": 254128,
-   "price": null,
+   "price": 35000,
    "vendors": []
   },
   {
@@ -3684,7 +3684,7 @@
    "learn": 255,
    "src": "recipe",
    "recipe": 14499,
-   "price": null,
+   "price": 89998,
    "vendors": []
   },
   {
@@ -3751,7 +3751,7 @@
    "learn": 255,
    "src": "recipe",
    "recipe": 254132,
-   "price": null,
+   "price": 20000,
    "vendors": []
   },
   {
@@ -3787,7 +3787,7 @@
    "learn": 260,
    "src": "recipe",
    "recipe": 14506,
-   "price": null,
+   "price": 9997,
    "vendors": []
   },
   {
@@ -3805,7 +3805,7 @@
    "learn": 260,
    "src": "recipe",
    "recipe": 254138,
-   "price": null,
+   "price": 23855,
    "vendors": []
   },
   {
@@ -3814,7 +3814,7 @@
    "learn": 265,
    "src": "recipe",
    "recipe": 14508,
-   "price": null,
+   "price": 14999,
    "vendors": []
   },
   {
@@ -4006,7 +4006,7 @@
    "learn": 295,
    "src": "recipe",
    "recipe": 14511,
-   "price": null,
+   "price": 500000,
    "vendors": []
   },
   {
@@ -4015,7 +4015,7 @@
    "learn": 295,
    "src": "recipe",
    "recipe": 14512,
-   "price": null,
+   "price": 19999,
    "vendors": []
   },
   {
@@ -4024,7 +4024,7 @@
    "learn": 295,
    "src": "recipe",
    "recipe": 14513,
-   "price": null,
+   "price": 510000,
    "vendors": []
   },
   {
@@ -4033,7 +4033,7 @@
    "learn": 295,
    "src": "recipe",
    "recipe": 14514,
-   "price": null,
+   "price": 15690,
    "vendors": []
   },
   {
@@ -4257,7 +4257,7 @@
    "learn": 300,
    "src": "recipe",
    "recipe": 254140,
-   "price": null,
+   "price": 10400,
    "vendors": []
   },
   {
@@ -4266,7 +4266,7 @@
    "learn": 300,
    "src": "recipe",
    "recipe": 273124,
-   "price": null,
+   "price": 122000,
    "vendors": []
   },
   {
@@ -4530,7 +4530,7 @@
      "id": 14047,
      "name": "Runecloth",
      "count": 5,
-     "price": 499
+     "price": 495
     }
    ],
    "source": "trainer",
@@ -4561,6 +4561,42 @@
    "tools": [],
    "taught_by": []
   },
+  "8772": {
+   "name": "Crimson Silk Belt",
+   "item": {
+    "id": 7055,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 4305,
+     "name": "Bolt of Silk Cloth",
+     "count": 4,
+     "price": null
+    },
+    {
+     "id": 7071,
+     "name": "Iron Buckle",
+     "count": 1,
+     "price": 140
+    },
+    {
+     "id": 2604,
+     "name": "Red Dye",
+     "count": 2,
+     "price": 50
+    },
+    {
+     "id": 4291,
+     "name": "Silken Thread",
+     "count": 1,
+     "price": 500
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
   "3845": {
    "name": "Soft-soled Linen Boots",
    "item": {
@@ -4578,7 +4614,7 @@
      "id": 2318,
      "name": "Light Leather",
      "count": 2,
-     "price": 33
+     "price": 32
     },
     {
      "id": 2321,
@@ -4608,13 +4644,61 @@
      "id": 4234,
      "name": "Heavy Leather",
      "count": 2,
-     "price": 222
+     "price": 250
     },
     {
      "id": 2321,
      "name": "Fine Thread",
      "count": 3,
      "price": 100
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "8804": {
+   "name": "Crimson Silk Gloves",
+   "item": {
+    "id": 7064,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 4305,
+     "name": "Bolt of Silk Cloth",
+     "count": 6,
+     "price": null
+    },
+    {
+     "id": 7068,
+     "name": "Elemental Fire",
+     "count": 2,
+     "price": 939
+    },
+    {
+     "id": 6371,
+     "name": "Fire Oil",
+     "count": 2,
+     "price": 89
+    },
+    {
+     "id": 4304,
+     "name": "Thick Leather",
+     "count": 2,
+     "price": 470
+    },
+    {
+     "id": 2604,
+     "name": "Red Dye",
+     "count": 4,
+     "price": 50
+    },
+    {
+     "id": 4291,
+     "name": "Silken Thread",
+     "count": 2,
+     "price": 500
     }
    ],
    "source": "trainer",
@@ -4753,45 +4837,6 @@
    "tools": [],
    "taught_by": []
   },
-  "18417": {
-   "name": "Runecloth Gloves",
-   "item": {
-    "id": 13863,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 14048,
-     "name": "Bolt of Runecloth",
-     "count": 4,
-     "price": null
-    },
-    {
-     "id": 8170,
-     "name": "Rugged Leather",
-     "count": 4,
-     "price": 1189
-    },
-    {
-     "id": 14341,
-     "name": "Rune Thread",
-     "count": 1,
-     "price": 5000
-    }
-   ],
-   "source": "recipe",
-   "tools": [],
-   "taught_by": [
-    {
-     "id": 14481,
-     "name": "Pattern: Runecloth Gloves",
-     "vendors": [
-      "Qia"
-     ],
-     "price": 16000
-    }
-   ]
-  },
   "18450": {
    "name": "Wizardweave Turban",
    "item": {
@@ -4809,13 +4854,13 @@
      "id": 11176,
      "name": "Dream Dust",
      "count": 4,
-     "price": 2169
+     "price": 2598
     },
     {
      "id": 7910,
      "name": "Star Ruby",
      "count": 1,
-     "price": 5399
+     "price": 5290
     },
     {
      "id": 14341,
@@ -4846,7 +4891,7 @@
      "id": 2589,
      "name": "Linen Cloth",
      "count": 2,
-     "price": 20
+     "price": 21
     }
    ],
    "source": "trainer",
@@ -4864,37 +4909,7 @@
      "id": 2592,
      "name": "Wool Cloth",
      "count": 3,
-     "price": 101
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "3861": {
-   "name": "Long Silken Cloak",
-   "item": {
-    "id": 4326,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 4305,
-     "name": "Bolt of Silk Cloth",
-     "count": 4,
-     "price": null
-    },
-    {
-     "id": 3827,
-     "name": "Mana Potion",
-     "count": 1,
-     "price": 207
-    },
-    {
-     "id": 4291,
-     "name": "Silken Thread",
-     "count": 1,
-     "price": 500
+     "price": 105
     }
    ],
    "source": "trainer",
@@ -4925,6 +4940,43 @@
    "tools": [],
    "taught_by": []
   },
+  "18420": {
+   "name": "Brightcloth Cloak",
+   "item": {
+    "id": 14103,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 14048,
+     "name": "Bolt of Runecloth",
+     "count": 4,
+     "price": null
+    },
+    {
+     "id": 3577,
+     "name": "Gold Bar",
+     "count": 2,
+     "price": 1189
+    },
+    {
+     "id": 14341,
+     "name": "Rune Thread",
+     "count": 1,
+     "price": 5000
+    }
+   ],
+   "source": "recipe",
+   "tools": [],
+   "taught_by": [
+    {
+     "id": 14484,
+     "name": "Pattern: Brightcloth Cloak",
+     "vendors": [],
+     "price": 20000
+    }
+   ]
+  },
   "3865": {
    "name": "Bolt of Mageweave",
    "item": {
@@ -4936,49 +4988,7 @@
      "id": 4338,
      "name": "Mageweave Cloth",
      "count": 5,
-     "price": 538
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "8766": {
-   "name": "Azure Silk Belt",
-   "item": {
-    "id": 7052,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 4305,
-     "name": "Bolt of Silk Cloth",
-     "count": 4,
-     "price": null
-    },
-    {
-     "id": 7070,
-     "name": "Elemental Water",
-     "count": 1,
-     "price": 898
-    },
-    {
-     "id": 6260,
-     "name": "Blue Dye",
-     "count": 2,
-     "price": 50
-    },
-    {
-     "id": 2321,
-     "name": "Fine Thread",
-     "count": 2,
-     "price": 100
-    },
-    {
-     "id": 7071,
-     "name": "Iron Buckle",
-     "count": 1,
-     "price": 158
+     "price": 521
     }
    ],
    "source": "trainer",
@@ -4996,7 +5006,7 @@
      "id": 4306,
      "name": "Silk Cloth",
      "count": 4,
-     "price": 200
+     "price": 189
     }
    ],
    "source": "trainer",

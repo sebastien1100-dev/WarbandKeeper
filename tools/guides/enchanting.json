@@ -50,58 +50,58 @@
   {
    "skill": [
     131,
-    151
+    159
    ],
    "recipe": 7863,
-   "crafts": 20
+   "crafts": 30
   },
   {
    "skill": [
-    151,
-    152
+    159,
+    160
    ],
    "recipe": 13628,
    "crafts": 1
   },
   {
    "skill": [
-    152,
-    160
-   ],
-   "recipe": 13501,
-   "crafts": 9
-  },
-  {
-   "skill": [
     160,
-    197
+    193
    ],
    "recipe": 13637,
-   "crafts": 44
+   "crafts": 37
   },
   {
    "skill": [
-    197,
-    206
+    193,
+    201
    ],
-   "recipe": 13663,
-   "crafts": 9
+   "recipe": 13661,
+   "crafts": 8
   },
   {
    "skill": [
-    206,
-    207
+    201,
+    202
    ],
    "recipe": 13702,
    "crafts": 1
   },
   {
    "skill": [
-    207,
+    202,
+    205
+   ],
+   "recipe": 13663,
+   "crafts": 3
+  },
+  {
+   "skill": [
+    205,
     210
    ],
    "recipe": 13746,
-   "crafts": 3
+   "crafts": 5
   },
   {
    "skill": [
@@ -114,26 +114,34 @@
   {
    "skill": [
     250,
+    255
+   ],
+   "recipe": 13836,
+   "crafts": 10
+  },
+  {
+   "skill": [
+    255,
     270
    ],
    "recipe": 25127,
-   "crafts": 25
+   "crafts": 20
   },
   {
    "skill": [
     270,
-    276
+    288
    ],
    "recipe": 13948,
-   "crafts": 7
+   "crafts": 26
   },
   {
    "skill": [
-    276,
+    288,
     300
    ],
    "recipe": 20017,
-   "crafts": 30
+   "crafts": 18
   }
  ],
  "sections": [
@@ -192,7 +200,7 @@
    "rank": "Expert",
    "skill": [
     130,
-    206
+    201
    ],
    "trainers": {
     "alliance": [
@@ -214,7 +222,7 @@
   {
    "rank": "Artisan",
    "skill": [
-    206,
+    201,
     300
    ],
    "trainers": {
@@ -392,7 +400,7 @@
    "learn": 60,
    "src": "recipe",
    "recipe": 6344,
-   "price": null,
+   "price": 377,
    "vendors": []
   },
   {
@@ -449,7 +457,7 @@
    "learn": 80,
    "src": "recipe",
    "recipe": 6347,
-   "price": null,
+   "price": 1860,
    "vendors": []
   },
   {
@@ -458,7 +466,7 @@
    "learn": 90,
    "src": "recipe",
    "recipe": 6348,
-   "price": null,
+   "price": 200,
    "vendors": []
   },
   {
@@ -525,7 +533,7 @@
    "learn": 110,
    "src": "recipe",
    "recipe": 11038,
-   "price": null,
+   "price": 613,
    "vendors": []
   },
   {
@@ -555,7 +563,7 @@
    "learn": 115,
    "src": "recipe",
    "recipe": 11081,
-   "price": null,
+   "price": 348,
    "vendors": []
   },
   {
@@ -573,7 +581,7 @@
    "learn": 120,
    "src": "recipe",
    "recipe": 6375,
-   "price": null,
+   "price": 800,
    "vendors": []
   },
   {
@@ -666,7 +674,7 @@
    "learn": 135,
    "src": "recipe",
    "recipe": 11098,
-   "price": null,
+   "price": 2200,
    "vendors": []
   },
   {
@@ -827,7 +835,7 @@
    "learn": 145,
    "src": "recipe",
    "recipe": 11150,
-   "price": null,
+   "price": 799,
    "vendors": []
   },
   {
@@ -845,7 +853,7 @@
    "learn": 145,
    "src": "recipe",
    "recipe": 11152,
-   "price": null,
+   "price": 749,
    "vendors": []
   },
   {
@@ -985,7 +993,7 @@
    "learn": 175,
    "src": "recipe",
    "recipe": 11164,
-   "price": null,
+   "price": 1249,
    "vendors": []
   },
   {
@@ -994,7 +1002,7 @@
    "learn": 175,
    "src": "recipe",
    "recipe": 11165,
-   "price": null,
+   "price": 1000,
    "vendors": []
   },
   {
@@ -1066,7 +1074,7 @@
    "learn": 190,
    "src": "recipe",
    "recipe": 17725,
-   "price": null,
+   "price": 20300,
    "vendors": []
   },
   {
@@ -1075,7 +1083,7 @@
    "learn": 190,
    "src": "recipe",
    "recipe": 249488,
-   "price": null,
+   "price": 230999,
    "vendors": []
   },
   {
@@ -1111,7 +1119,7 @@
    "learn": 200,
    "src": "recipe",
    "recipe": 11166,
-   "price": null,
+   "price": 1199,
    "vendors": []
   },
   {
@@ -1197,7 +1205,7 @@
    "learn": 210,
    "src": "recipe",
    "recipe": 11202,
-   "price": null,
+   "price": 8000,
    "vendors": []
   },
   {
@@ -1329,7 +1337,7 @@
    "learn": 215,
    "src": "recipe",
    "recipe": 11203,
-   "price": null,
+   "price": 1124,
    "vendors": []
   },
   {
@@ -1347,7 +1355,7 @@
    "learn": 220,
    "src": "recipe",
    "recipe": 11204,
-   "price": null,
+   "price": 2504,
    "vendors": []
   },
   {
@@ -1434,7 +1442,7 @@
    "learn": 225,
    "src": "recipe",
    "recipe": 11205,
-   "price": null,
+   "price": 15098,
    "vendors": []
   },
   {
@@ -1443,7 +1451,7 @@
    "learn": 225,
    "src": "recipe",
    "recipe": 11206,
-   "price": null,
+   "price": 8000,
    "vendors": []
   },
   {
@@ -1572,7 +1580,7 @@
    "learn": 245,
    "src": "recipe",
    "recipe": 11225,
-   "price": null,
+   "price": 3119,
    "vendors": []
   },
   {
@@ -1664,7 +1672,7 @@
    "learn": 265,
    "src": "recipe",
    "recipe": 11207,
-   "price": null,
+   "price": 10000,
    "vendors": []
   },
   {
@@ -1673,7 +1681,7 @@
    "learn": 265,
    "src": "recipe",
    "recipe": 11813,
-   "price": null,
+   "price": 4310,
    "vendors": []
   },
   {
@@ -1682,7 +1690,7 @@
    "learn": 265,
    "src": "recipe",
    "recipe": 16216,
-   "price": null,
+   "price": 180533,
    "vendors": []
   },
   {
@@ -1703,7 +1711,7 @@
    "learn": 270,
    "src": "recipe",
    "recipe": 16218,
-   "price": null,
+   "price": 103825,
    "vendors": []
   },
   {
@@ -1712,7 +1720,7 @@
    "learn": 270,
    "src": "recipe",
    "recipe": 16219,
-   "price": null,
+   "price": 130400,
    "vendors": []
   },
   {
@@ -1925,7 +1933,7 @@
    "learn": 295,
    "src": "recipe",
    "recipe": 16244,
-   "price": null,
+   "price": 188099,
    "vendors": []
   },
   {
@@ -1934,7 +1942,7 @@
    "learn": 295,
    "src": "recipe",
    "recipe": 16245,
-   "price": null,
+   "price": 10200,
    "vendors": []
   },
   {
@@ -1943,7 +1951,7 @@
    "learn": 295,
    "src": "recipe",
    "recipe": 16247,
-   "price": null,
+   "price": 190000,
    "vendors": []
   },
   {
@@ -1979,7 +1987,7 @@
    "learn": 300,
    "src": "recipe",
    "recipe": 16251,
-   "price": null,
+   "price": 7497,
    "vendors": []
   },
   {
@@ -1997,7 +2005,7 @@
    "learn": 300,
    "src": "recipe",
    "recipe": 16250,
-   "price": null,
+   "price": 109600,
    "vendors": []
   },
   {
@@ -2024,7 +2032,7 @@
    "learn": 300,
    "src": "recipe",
    "recipe": 16255,
-   "price": null,
+   "price": 11988,
    "vendors": []
   },
   {
@@ -2520,13 +2528,13 @@
      "id": 11178,
      "name": "Large Radiant Shard",
      "count": 1,
-     "price": 9695
+     "price": 9900
     },
     {
      "id": 8153,
      "name": "Wildvine",
      "count": 1,
-     "price": 212
+     "price": 190
     }
    ],
    "source": "trainer",
@@ -2535,20 +2543,20 @@
    ],
    "taught_by": []
   },
-  "13501": {
-   "name": "Enchant Bracer - Lesser Stamina",
+  "13661": {
+   "name": "Enchant Bracer - Strength",
    "item": null,
    "reagents": [
     {
-     "id": 11083,
-     "name": "Soul Dust",
+     "id": 11137,
+     "name": "Vision Dust",
      "count": 1,
-     "price": 417
+     "price": 723
     }
    ],
    "source": "trainer",
    "tools": [
-    "Runed Silver Rod"
+    "Runed Golden Rod"
    ],
    "taught_by": []
   },
@@ -2560,7 +2568,7 @@
      "id": 11137,
      "name": "Vision Dust",
      "count": 1,
-     "price": 864
+     "price": 723
     }
    ],
    "source": "trainer",
@@ -2577,7 +2585,7 @@
      "id": 11083,
      "name": "Soul Dust",
      "count": 1,
-     "price": 417
+     "price": 473
     }
    ],
    "source": "trainer",
@@ -2597,25 +2605,25 @@
      "id": 11144,
      "name": "Truesilver Rod",
      "count": 1,
-     "price": 3700
+     "price": 4699
     },
     {
      "id": 7971,
      "name": "Black Pearl",
      "count": 1,
-     "price": 2295
+     "price": 7199
     },
     {
      "id": 11135,
      "name": "Greater Mystic Essence",
      "count": 1,
-     "price": 2163
+     "price": 2195
     },
     {
      "id": 11137,
      "name": "Vision Dust",
      "count": 1,
-     "price": 864
+     "price": 723
     }
    ],
    "source": "trainer",
@@ -2633,19 +2641,19 @@
      "id": 11176,
      "name": "Dream Dust",
      "count": 1,
-     "price": 2169
+     "price": 2598
     },
     {
      "id": 8831,
      "name": "Purple Lotus",
      "count": 1,
-     "price": 757
+     "price": 400
     },
     {
      "id": 8925,
      "name": "Crystal Vial",
      "count": 1,
-     "price": 455
+     "price": 488
     }
    ],
    "source": "recipe",
@@ -2671,7 +2679,7 @@
      "id": 10940,
      "name": "Strange Dust",
      "count": 4,
-     "price": 96
+     "price": 105
     }
    ],
    "source": "trainer",
@@ -2687,6 +2695,23 @@
     }
    ]
   },
+  "13836": {
+   "name": "Enchant Boots - Stamina",
+   "item": null,
+   "reagents": [
+    {
+     "id": 11137,
+     "name": "Vision Dust",
+     "count": 2,
+     "price": 723
+    }
+   ],
+   "source": "trainer",
+   "tools": [
+    "Runed Truesilver Rod"
+   ],
+   "taught_by": []
+  },
   "20017": {
    "name": "Enchant Shield - Greater Stamina",
    "item": null,
@@ -2695,7 +2720,7 @@
      "id": 11176,
      "name": "Dream Dust",
      "count": 6,
-     "price": 2169
+     "price": 2598
     }
    ],
    "source": "recipe",
@@ -2722,7 +2747,7 @@
      "id": 11137,
      "name": "Vision Dust",
      "count": 1,
-     "price": 864
+     "price": 723
     }
    ],
    "source": "trainer",
@@ -2742,25 +2767,25 @@
      "id": 6338,
      "name": "Silver Rod",
      "count": 1,
-     "price": 950
+     "price": 1000
     },
     {
      "id": 10940,
      "name": "Strange Dust",
      "count": 3,
-     "price": 96
+     "price": 105
     },
     {
      "id": 10938,
      "name": "Lesser Magic Essence",
      "count": 4,
-     "price": 161
+     "price": 164
     },
     {
      "id": 1210,
      "name": "Shadowgem",
      "count": 1,
-     "price": 322
+     "price": 298
     }
    ],
    "source": "trainer",
@@ -2784,7 +2809,7 @@
      "id": 10938,
      "name": "Lesser Magic Essence",
      "count": 1,
-     "price": 161
+     "price": 164
     }
    ],
    "source": "trainer",
@@ -2810,7 +2835,7 @@
      "id": 10938,
      "name": "Lesser Magic Essence",
      "count": 2,
-     "price": 161
+     "price": 164
     }
    ],
    "source": "trainer",
@@ -2847,25 +2872,25 @@
      "id": 11128,
      "name": "Golden Rod",
      "count": 1,
-     "price": 2694
+     "price": 7900
     },
     {
      "id": 5500,
      "name": "Iridescent Pearl",
      "count": 1,
-     "price": 1198
+     "price": 989
     },
     {
      "id": 11082,
      "name": "Greater Astral Essence",
      "count": 1,
-     "price": 2269
+     "price": 2888
     },
     {
      "id": 11083,
      "name": "Soul Dust",
      "count": 1,
-     "price": 417
+     "price": 473
     }
    ],
    "source": "trainer",
@@ -2883,7 +2908,7 @@
      "id": 6217,
      "name": "Copper Rod",
      "count": 1,
-     "price": 43
+     "price": 29
     },
     {
      "id": 247786,
@@ -2904,7 +2929,7 @@
      "id": 11134,
      "name": "Lesser Mystic Essence",
      "count": 1,
-     "price": 819
+     "price": 790
     }
    ],
    "source": "trainer",

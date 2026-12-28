@@ -4,34 +4,26 @@
   {
    "skill": [
     1,
-    41
+    38
    ],
    "recipe": 3275,
-   "crafts": 44
+   "crafts": 39
   },
   {
    "skill": [
-    41,
-    75
+    38,
+    56
    ],
-   "recipe": 3276,
-   "crafts": 47
+   "recipe": 1244431,
+   "crafts": 18
   },
   {
    "skill": [
-    75,
-    80
-   ],
-   "recipe": 1244432,
-   "crafts": 5
-  },
-  {
-   "skill": [
-    80,
+    56,
     90
    ],
-   "recipe": 7934,
-   "crafts": 12
+   "recipe": 1244432,
+   "crafts": 35
   },
   {
    "skill": [
@@ -103,14 +95,14 @@
    "rank": "Apprentice",
    "skill": [
     1,
-    75
+    56
    ],
    "trainers": null
   },
   {
    "rank": "Journeyman",
    "skill": [
-    75,
+    56,
     125
    ],
    "trainers": {
@@ -304,7 +296,7 @@
    "learn": 130,
    "src": "recipe",
    "recipe": 6454,
-   "price": null,
+   "price": 8000,
    "vendors": []
   },
   {
@@ -313,7 +305,7 @@
    "learn": 140,
    "src": "recipe",
    "recipe": 255724,
-   "price": null,
+   "price": 2400,
    "vendors": []
   },
   {
@@ -322,7 +314,7 @@
    "learn": 140,
    "src": "recipe",
    "recipe": 273105,
-   "price": null,
+   "price": 137500,
    "vendors": []
   },
   {
@@ -340,7 +332,7 @@
    "learn": 155,
    "src": "recipe",
    "recipe": 255723,
-   "price": null,
+   "price": 877,
    "vendors": []
   },
   {
@@ -361,7 +353,7 @@
    "learn": 200,
    "src": "recipe",
    "recipe": 255726,
-   "price": null,
+   "price": 3957,
    "vendors": []
   },
   {
@@ -382,7 +374,7 @@
    "learn": 210,
    "src": "recipe",
    "recipe": 255727,
-   "price": null,
+   "price": 1600,
    "vendors": []
   },
   {
@@ -391,7 +383,7 @@
    "learn": 215,
    "src": "recipe",
    "recipe": 255725,
-   "price": null,
+   "price": 3900,
    "vendors": []
   },
   {
@@ -427,7 +419,7 @@
    "learn": 265,
    "src": "recipe",
    "recipe": 255730,
-   "price": null,
+   "price": 24000,
    "vendors": []
   },
   {
@@ -447,7 +439,7 @@
    "learn": 280,
    "src": "recipe",
    "recipe": 255731,
-   "price": null,
+   "price": 52000,
    "vendors": []
   },
   {
@@ -499,7 +491,7 @@
    "learn": 300,
    "src": "recipe",
    "recipe": 273118,
-   "price": null,
+   "price": 124348,
    "vendors": []
   }
  ],
@@ -522,7 +514,7 @@
      "id": 14047,
      "name": "Runecloth",
      "count": 1,
-     "price": 499
+     "price": 495
     }
    ],
    "source": "trainer",
@@ -540,7 +532,7 @@
      "id": 14047,
      "name": "Runecloth",
      "count": 2,
-     "price": 499
+     "price": 495
     }
    ],
    "source": "trainer",
@@ -558,25 +550,7 @@
      "id": 2589,
      "name": "Linen Cloth",
      "count": 1,
-     "price": 20
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
-  },
-  "3276": {
-   "name": "Heavy Linen Bandage",
-   "item": {
-    "id": 2581,
-    "count": 1
-   },
-   "reagents": [
-    {
-     "id": 2589,
-     "name": "Linen Cloth",
-     "count": 2,
-     "price": 20
+     "price": 21
     }
    ],
    "source": "trainer",
@@ -594,7 +568,7 @@
      "id": 4338,
      "name": "Mageweave Cloth",
      "count": 1,
-     "price": 538
+     "price": 521
     }
    ],
    "source": "recipe",
@@ -622,7 +596,7 @@
      "id": 3174,
      "name": "Spider Ichor",
      "count": 1,
-     "price": 20
+     "price": 21
     },
     {
      "id": 2678,
@@ -635,6 +609,36 @@
      "name": "Bottle of Dalaran Noir",
      "count": 1,
      "price": 50
+    }
+   ],
+   "source": "trainer",
+   "tools": [],
+   "taught_by": []
+  },
+  "1244431": {
+   "name": "Minor Healing Potion",
+   "item": {
+    "id": 118,
+    "count": 1
+   },
+   "reagents": [
+    {
+     "id": 3371,
+     "name": "Empty Vial",
+     "count": 1,
+     "price": 4
+    },
+    {
+     "id": 2678,
+     "name": "Mild Spices",
+     "count": 1,
+     "price": 2
+    },
+    {
+     "id": 2447,
+     "name": "Peacebloom",
+     "count": 1,
+     "price": 19
     }
    ],
    "source": "trainer",
@@ -664,7 +668,7 @@
      "id": 2450,
      "name": "Briarthorn",
      "count": 1,
-     "price": 116
+     "price": 40
     }
    ],
    "source": "trainer",
@@ -694,7 +698,7 @@
      "id": 2453,
      "name": "Bruiseweed",
      "count": 1,
-     "price": 96
+     "price": 32
     }
    ],
    "source": "trainer",
@@ -712,7 +716,7 @@
      "id": 4338,
      "name": "Mageweave Cloth",
      "count": 2,
-     "price": 538
+     "price": 521
     }
    ],
    "source": "trainer",
@@ -730,7 +734,7 @@
      "id": 4306,
      "name": "Silk Cloth",
      "count": 1,
-     "price": 200
+     "price": 189
     }
    ],
    "source": "trainer",
@@ -748,7 +752,7 @@
      "id": 4306,
      "name": "Silk Cloth",
      "count": 2,
-     "price": 200
+     "price": 189
     }
    ],
    "source": "recipe",
@@ -764,24 +768,6 @@
      "price": 2200
     }
    ]
-  },
-  "7934": {
-   "name": "Anti-Venom",
-   "item": {
-    "id": 6452,
-    "count": 3
-   },
-   "reagents": [
-    {
-     "id": 1475,
-     "name": "Small Venom Sac",
-     "count": 1,
-     "price": 99
-    }
-   ],
-   "source": "trainer",
-   "tools": [],
-   "taught_by": []
   }
  }
 }

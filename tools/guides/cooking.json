@@ -4,26 +4,26 @@
   {
    "skill": [
     1,
-    51
+    50
    ],
    "recipe": 2540,
-   "crafts": 51
+   "crafts": 50
   },
   {
    "skill": [
-    51,
-    91
+    50,
+    110
    ],
    "recipe": 6499,
-   "crafts": 40
+   "crafts": 70
   },
   {
    "skill": [
-    91,
+    110,
     125
    ],
    "recipe": 2546,
-   "crafts": 35
+   "crafts": 16
   },
   {
    "skill": [
@@ -52,18 +52,18 @@
   {
    "skill": [
     215,
-    257
+    250
    ],
    "recipe": 21175,
-   "crafts": 49
+   "crafts": 38
   },
   {
    "skill": [
-    257,
+    250,
     300
    ],
    "recipe": 18243,
-   "crafts": 46
+   "crafts": 53
   }
  ],
  "sections": [
@@ -71,14 +71,14 @@
    "rank": "Apprentice",
    "skill": [
     1,
-    51
+    50
    ],
    "trainers": null
   },
   {
    "rank": "Journeyman",
    "skill": [
-    51,
+    50,
     125
    ],
    "trainers": {
@@ -342,7 +342,7 @@
    "learn": 25,
    "src": "recipe",
    "recipe": 263511,
-   "price": null,
+   "price": 600,
    "vendors": []
   },
   {
@@ -377,7 +377,7 @@
    "learn": 35,
    "src": "recipe",
    "recipe": 263513,
-   "price": null,
+   "price": 1000,
    "vendors": []
   },
   {
@@ -623,7 +623,7 @@
    "learn": 85,
    "src": "recipe",
    "recipe": 6661,
-   "price": null,
+   "price": 28599,
    "vendors": []
   },
   {
@@ -632,7 +632,7 @@
    "learn": 85,
    "src": "recipe",
    "recipe": 251526,
-   "price": null,
+   "price": 65099,
    "vendors": []
   },
   {
@@ -673,7 +673,7 @@
    "learn": 90,
    "src": "recipe",
    "recipe": 273087,
-   "price": null,
+   "price": 177500,
    "vendors": []
   },
   {
@@ -877,7 +877,7 @@
    "learn": 140,
    "src": "recipe",
    "recipe": 273102,
-   "price": null,
+   "price": 39989,
    "vendors": []
   },
   {
@@ -886,7 +886,7 @@
    "learn": 150,
    "src": "recipe",
    "recipe": 3736,
-   "price": null,
+   "price": 649,
    "vendors": []
   },
   {
@@ -906,7 +906,7 @@
    "learn": 175,
    "src": "recipe",
    "recipe": 3737,
-   "price": null,
+   "price": 550,
    "vendors": []
   },
   {
@@ -1455,7 +1455,7 @@
    "learn": 275,
    "src": "recipe",
    "recipe": 250175,
-   "price": null,
+   "price": 12000,
    "vendors": []
   },
   {
@@ -1464,7 +1464,7 @@
    "learn": 275,
    "src": "recipe",
    "recipe": 250176,
-   "price": null,
+   "price": 899,
    "vendors": []
   },
   {
@@ -1482,7 +1482,7 @@
    "learn": 275,
    "src": "recipe",
    "recipe": 250178,
-   "price": null,
+   "price": 56900,
    "vendors": []
   },
   {
@@ -1500,7 +1500,7 @@
    "learn": 275,
    "src": "recipe",
    "recipe": 250180,
-   "price": null,
+   "price": 49698,
    "vendors": []
   },
   {
@@ -1518,7 +1518,7 @@
    "learn": 275,
    "src": "recipe",
    "recipe": 250183,
-   "price": null,
+   "price": 30095,
    "vendors": []
   },
   {
@@ -1582,7 +1582,7 @@
      "id": 5503,
      "name": "Clam Meat",
      "count": 1,
-     "price": 47
+     "price": 18
     },
     {
      "id": 159,
@@ -1606,7 +1606,7 @@
      "id": 5504,
      "name": "Tangy Clam Meat",
      "count": 1,
-     "price": 77
+     "price": 64
     },
     {
      "id": 2692,
@@ -1630,7 +1630,7 @@
      "id": 13759,
      "name": "Raw Nightfin Snapper",
      "count": 1,
-     "price": 200
+     "price": 93
     },
     {
      "id": 159,
@@ -1663,7 +1663,7 @@
      "id": 769,
      "name": "Chunk of Boar Meat",
      "count": 1,
-     "price": 28
+     "price": 40
     }
    ],
    "source": "trainer",
@@ -1681,7 +1681,7 @@
      "id": 2677,
      "name": "Boar Ribs",
      "count": 1,
-     "price": 62
+     "price": 67
     },
     {
      "id": 2678,
@@ -1740,7 +1740,7 @@
      "id": 12205,
      "name": "White Spider Meat",
      "count": 2,
-     "price": 199
+     "price": 213
     }
    ],
    "source": "trainer",
@@ -1758,7 +1758,7 @@
      "id": 8959,
      "name": "Raw Spinefin Halibut",
      "count": 1,
-     "price": 185
+     "price": 160
     }
    ],
    "source": "trainer",
