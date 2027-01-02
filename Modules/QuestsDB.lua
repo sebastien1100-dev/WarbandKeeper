@@ -1757,7 +1757,7 @@ WK.QuestsDB = {
 {91733,"Downstream","En aval",10,7,1,nil,nil,nil,76.5,71.9,248265,630},
 {91738,"An Apple Treat","Y a de la pomme",10,7,1,nil,nil,nil,24.1,73.2,955,630},
 {94774,"Divine Grace","Grâce divine",10,10,1,16,"c",nil,43.3,65.7,377,210,nil,nil,nil,nil,nil,{94773,94775,94776,94777,94778,94779},nil,nil,nil,1},
-{94792,"Taming the Beast","Dompter la bête",10,10,1,4,"c",nil,41.1,66.2,251507,840,nil,nil,94863,nil,nil,{94863}},
+{94792,"Taming the Beast","Dompter la bête",10,10,1,4,"c",nil,41.1,66.2,251507,840,nil,nil,94863,nil,nil,{94013,94863}},
 {94793,"Training the Beast","Entraîner la bête",10,10,1,4,"c",nil,41.1,66.2,251507,420,{94864},nil,nil,nil,nil,nil,nil,nil,nil,12},
 {94863,"Taming the Beast","Dompter la bête",10,10,1,4,"c",nil,41.1,66.2,251507,840,{94792},nil,94864,nil,nil,{94864}},
 {94864,"Taming the Beast","Dompter la bête",10,10,1,4,"c",nil,41.1,66.2,251507,840,{94863},nil,94793,nil,nil,{94793},nil,nil,nil,12},
